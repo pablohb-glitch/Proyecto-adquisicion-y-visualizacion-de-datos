@@ -163,7 +163,20 @@ def df_jugadores_inicio()->pd.DataFrame:
     jugadores = imputar_stats_FWD(jugadores)
     jugadores.loc[jugadores['position'] != "GK",['saves','goals_conceded']]=jugadores.loc[jugadores['position'] != "GK", ['saves','goals_conceded']].fillna(0)
     df_estudio(jugadores)
-    
+    jugadores.set_index('player_name')
     return jugadores
 
-d = df_jugadores_inicio()
+def df_eventos():
+    match_register = pd.read_csv(r"FIcheros\2026match_register.csv",sep=";")
+    def df_estudio(df:pd.DataFrame):
+        df1 = pd.DataFrame({
+            "Dytpes" : df.dtypes.astype(str),
+            "%nulos": (df.isna().mean()*100).round(2),
+            "nº de nulos": df.isna().sum(),
+            "valores_unicos": df.nunique(),
+            "numero_repetido": [df[col].duplicated().sum() for col in df.columns]}) 
+        print(df1)
+
+        
+    df_estudio(match_register)
+df_eventos()
