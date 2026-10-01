@@ -161,7 +161,9 @@ def df_jugadores_inicio()->pd.DataFrame:
                             
                 return df
     jugadores = imputar_stats_FWD(jugadores)
+    jugadores.loc[jugadores['position'] != "GK",['saves','goals_conceded']]=jugadores.loc[jugadores['position'] != "GK", ['saves','goals_conceded']].fillna(0)
     df_estudio(jugadores)
+    
     return jugadores
 
 d = df_jugadores_inicio()
