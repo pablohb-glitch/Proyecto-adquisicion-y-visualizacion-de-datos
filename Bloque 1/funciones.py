@@ -1,7 +1,7 @@
 import os
 os.getcwd()
 import pandas as pd
-import matplotlib as plt 
+import matplotlib.pyplot as plt 
 pd.set_option('display.max_columns', None)
 pd.set_option('display.max_rows', None)
 #from sklearn.linear_model import LinearRegression
@@ -85,25 +85,23 @@ def df_jugadores_inicio()->pd.DataFrame:
         for posicion in posiciones:
             print(f"{posicion}:\n")
             print(df[df['position']==posicion].isna().sum())
+    observaar_datos_nulos(jugadores)
         
     def imputar_stats_GK(df:pd.DataFrame):
         print(""""Vamos a imputar los datos qeu faltan de los porteros mediante imputacion
           por media ya que los porteros suelen tener todo el mismo valor en las variables 
           goles,asistencias,disparos,amarillas y rojas""")
         for i in ['goals','assists','shots','yellow_cards','red_cards']:
-            moda_gk = df[df['position']=='GK'][i].mode()
+            moda_gk = df.loc[df['position'] == 'GK', i].mode()[0]
             df.loc[df['position']=='GK',i]= df.loc[df['position'] == 'GK', i].fillna(moda_gk)
         return df
     jugadores = imputar_stats_GK(jugadores)
 
     def imputar_stats_DEF(df:pd.DataFrame):
         print("Vamos a imputar los datos faltantes de los defensas por la media segun rangos de valores de mercado")
-        df_def = df[df['position']=='DEF']
-        max_value = df_def['value_market_eur'].max()
-        min_value = df_def['value_market_eur'].min()
-        
+        condicion = df['position']=='DEF'
+
         rangos_market = {'bajo':5000000,'medio':20000000,'alto':50000000} ## datos puestos manualmente buscndo en transfer market 
-        df_def = df_def[['goals','assists','shots','yellow_cards','red_cards','value_market_eur']].copy()
 
         def nivel(value,rangos:dict):
             for i in rangos.keys():
@@ -112,11 +110,55 @@ def df_jugadores_inicio()->pd.DataFrame:
                     return i
             return 'elite'
         
-        df_def['nivel'] = df_def['value_market_eur'].apply(nivel,rangos= rangos_market)
+        niveles = df.loc[condicion,'market_value_eur'].apply(nivel,rangos= rangos_market)
 
         for col in ['goals','assists','shots','yellow_cards','red_cards']:
-            df_def[col] = df_def[col].fillna(df_def.groupby('nivel')[col].transform('mean'))
+            medias_nivel = df.loc[condicion].groupby(niveles)[col].transform('mean')
+            df.loc[condicion, col] = df.loc[condicion, col].fillna(medias_nivel)
         
-        return df_def
+        return df
     
     jugadores = imputar_stats_DEF(jugadores)
+    def imputar_stats_MED(df:pd.DataFrame):
+            print("Vamos a imputar los datos faltantes de los medio centros por la media segun rangos de valores de mercado")
+            condicion = df['position']=='MID'
+           
+            rangos_market = {'bajo':8000000,'medio':30000000,'alto':75000000} ## datos puestos manualmente buscndo en transfer market 
+
+            def nivel(value,rangos:dict):
+                for i in rangos.keys():
+                    if  value<= rangos[i]:
+
+                        return i
+                return 'elite'
+            
+            niveles = df.loc[condicion,'market_value_eur'].apply(nivel,rangos= rangos_market)
+
+            for col in ['goals','assists','shots','yellow_cards','red_cards']:
+                medias_nivel = df.loc[condicion].groupby(niveles)[col].transform('mean')
+                df.loc[condicion, col] = df.loc[condicion, col].fillna(medias_nivel)
+                        
+            return df
+    jugadores = imputar_stats_MED(jugadores)
+    def imputar_stats_FWD(df:pd.DataFrame):
+                print("Vamos a imputar los datos faltantes de los FWD centros por la media segun rangos de valores de mercado")
+                condicion = df['position']=='FWD'
+               
+                rangos_market = {'bajo':12000000,'medio':40000000,'alto':100000000} ## datos puestos manualmente buscndo en transfer market 
+    
+                def nivel(value,rangos:dict):
+                    for i in rangos.keys():
+                        if  value<= rangos[i]:
+    
+                            return i
+                    return 'elite'
+                
+                niveles = df.loc[condicion,'market_value_eur'].apply(nivel,rangos= rangos_market)
+    
+                for col in ['goals','assists','shots','yellow_cards','red_cards']:
+                    medias_nivel = df.loc[condicion].groupby(niveles)[col].transform('mean')
+                    df.loc[condicion, col] = df.loc[condicion, col].fillna(medias_nivel)
+                            
+                return df
+    jugadores = imputar_stats_FWD(jugadores)
+    return jugadores
