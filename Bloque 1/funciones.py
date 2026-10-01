@@ -182,6 +182,8 @@ def df_eventos():
         
     df_estudio(match_register)
     match_register= match_register.merge(df_players_stats,how='left',indicator='merge')
-    print(match_register.head())
+    match_register.drop(columns=['merge','player_id'],inplace=True)
+    match_register.set_index('event_id',inplace=True)
+    print(match_register.head(),match_register.shape)
 
 df_eventos()
