@@ -168,6 +168,8 @@ def df_jugadores_inicio()->pd.DataFrame:
 
 def df_eventos():
     match_register = pd.read_csv(r"FIcheros\2026match_register.csv",sep=";")
+    df_players_stats = pd.read_csv(r"FIcheros\2026player_stats.csv",sep=";")
+    df_players_stats = df_players_stats[['player_name','player_id']].copy()
     def df_estudio(df:pd.DataFrame):
         df1 = pd.DataFrame({
             "Dytpes" : df.dtypes.astype(str),
@@ -179,4 +181,7 @@ def df_eventos():
 
         
     df_estudio(match_register)
+    match_register= match_register.merge(df_players_stats,how='left',indicator='merge')
+    print(match_register.head())
+
 df_eventos()
