@@ -194,4 +194,4 @@ def df_eventos():
     df_estudio(match_register)
 
 
-df_eventos()
+    return match_register
