@@ -137,7 +137,7 @@ def df_jugadores_inicio()->pd.DataFrame:
             for col in ['goals','assists','shots','yellow_cards','red_cards']:
                 medias_nivel = df.loc[condicion].groupby(niveles)[col].transform('mean')
                 df.loc[condicion, col] = df.loc[condicion, col].fillna(medias_nivel)
-                        
+                 
             return df
     jugadores = imputar_stats_MED(jugadores)
     def imputar_stats_FWD(df:pd.DataFrame):
@@ -161,4 +161,7 @@ def df_jugadores_inicio()->pd.DataFrame:
                             
                 return df
     jugadores = imputar_stats_FWD(jugadores)
+    df_estudio(jugadores)
     return jugadores
+
+d = df_jugadores_inicio()
