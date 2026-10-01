@@ -95,4 +95,28 @@ def df_jugadores_inicio()->pd.DataFrame:
             df.loc[df['position']=='GK',i]= df.loc[df['position'] == 'GK', i].fillna(moda_gk)
         return df
     jugadores = imputar_stats_GK(jugadores)
-    def imputar 
+
+    def imputar_stats_DEF(df:pd.DataFrame):
+        print("Vamos a imputar los datos faltantes de los defensas por la media segun rangos de valores de mercado")
+        df_def = df[df['position']=='DEF']
+        max_value = df_def['value_market_eur'].max()
+        min_value = df_def['value_market_eur'].min()
+        
+        rangos_market = {'bajo':5000000,'medio':20000000,'alto':50000000} ## datos puestos manualmente buscndo en transfer market 
+        df_def = df_def[['goals','assists','shots','yellow_cards','red_cards','value_market_eur']].copy()
+
+        def nivel(value,rangos:dict):
+            for i in rangos.keys():
+                if  value<= rangos[i]:
+
+                    return i
+            return 'elite'
+        
+        df_def['nivel'] = df_def['value_market_eur'].apply(nivel,rangos= rangos_market)
+
+        for col in ['goals','assists','shots','yellow_cards','red_cards']:
+            df_def[col] = df_def[col].fillna(df_def.groupby('nivel')[col].transform('mean'))
+        
+        return df_def
+    
+    jugadores = imputar_stats_DEF(jugadores)
