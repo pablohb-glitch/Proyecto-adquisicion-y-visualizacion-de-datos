@@ -170,6 +170,7 @@ def df_eventos():
     match_register = pd.read_csv(r"FIcheros\2026match_register.csv",sep=";")
     df_players_stats = pd.read_csv(r"FIcheros\2026player_stats.csv",sep=";")
     df_players_stats = df_players_stats[['player_name','player_id']].copy()
+    
     def df_estudio(df:pd.DataFrame):
         df1 = pd.DataFrame({
             "Dytpes" : df.dtypes.astype(str),
@@ -185,13 +186,18 @@ def df_eventos():
     match_register.drop(columns=['merge','player_id'],inplace=True)
     match_register.set_index('event_id',inplace=True)
     print(match_register.head(),match_register.shape)
+    
     match_register.drop_duplicates(inplace=True)
     match_register.dropna(subset=['match_id','event_type','team_id'],inplace=True)
     match_register.dropna(subset='player_name',inplace=True)
     df_estudio(match_register)
+
     print(match_register['event_type'].value_counts())
     match_register['event_type']= match_register['event_type'].replace({'Review VAR':'VAR Review'})
     df_estudio(match_register)
-
-
+    match_register['minute'] = match_register['minute'].interpolate('linear')
+    df_estudio(match_register)
+    
     return match_register
+
+eventos = df_eventos()
