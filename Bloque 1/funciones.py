@@ -77,7 +77,7 @@ def df_jugadores_inicio()->pd.DataFrame:
     
     jugadores = imputar_valor_mercado(jugadores)
 
-    def observaar_datos_nulos(df:pd.DataFrame):
+    def observar_datos_nulos(df:pd.DataFrame):
         posiciones = df['position'].unique().tolist()
         jugadores_pos = df.groupby(by='position').mean(numeric_only=True)
         jugadores_pos.drop(columns=['player_id','team_id','matches_played','minutes_played','caps','market_value_eur','average_rating'])
@@ -85,7 +85,7 @@ def df_jugadores_inicio()->pd.DataFrame:
         for posicion in posiciones:
             print(f"{posicion}:\n")
             print(df[df['position']==posicion].isna().sum())
-    observaar_datos_nulos(jugadores)
+    observar_datos_nulos(jugadores)
         
     def imputar_stats_GK(df:pd.DataFrame):
         print(""""Vamos a imputar los datos qeu faltan de los porteros mediante imputacion
@@ -201,3 +201,7 @@ def df_eventos():
     return match_register
 
 eventos = df_eventos()
+
+
+
+
