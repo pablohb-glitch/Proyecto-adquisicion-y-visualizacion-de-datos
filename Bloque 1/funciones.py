@@ -4,7 +4,7 @@ import pandas as pd
 import matplotlib.pyplot as plt 
 pd.set_option('display.max_columns', None)
 pd.set_option('display.max_rows', None)
-#from sklearn.linear_model import LinearRegression
+from sklearn.linear_model import LinearRegression
 
 def df_jugadores_inicio()->pd.DataFrame:
     df_squad_players = pd.read_csv(r"FIcheros\2026squads_and_players.csv",sep=";")
@@ -199,8 +199,61 @@ def df_eventos():
     df_estudio(match_register)
     
     return match_register
+def imputar_average_rating_regresion(df: pd.DataFrame) -> pd.DataFrame:
+        print("Imputando average_rating mediante Regresión Lineal por posición...")
 
-eventos = df_eventos()
+        # 1. Definir variables predictoras según el rol
+        features_gk = ['saves', 'goals_conceded', 'yellow_cards', 'red_cards']
+        features_campo = ['goals', 'assists', 'shots', 'yellow_cards', 'red_cards']
+        target = 'average_rating'
+
+        # 2. Máscaras para segmentar
+        es_gk = df['position'] == 'GK'
+        es_campo = df['position'] != 'GK'
+
+        def _ajustar_e_imputar(mask, features):
+            sub = df[mask]
+            
+            # Filas completas para entrenar y filas nulas para predecir
+            train_mask = sub[target].notna()
+            impute_mask = sub[target].isna()
+
+            if impute_mask.sum() == 0:
+                return  # No hay nulos que imputar en este grupo
+
+            X_train = sub.loc[train_mask, features]
+            y_train = sub.loc[train_mask, target]
+            X_impute = sub.loc[impute_mask, features]
+
+            # Entrenar regresión
+            modelo = LinearRegression()
+            modelo.fit(X_train, y_train)
+
+            # Predecir e imputar
+            predicciones = modelo.predict(X_impute)
+            
+            # Opcional: restringir al rango típico de notas (1.0 a 10.0)
+            predicciones = predicciones.clip(min=1.0, max=10.0)
+
+            df.loc[sub[impute_mask].index, target] = predicciones
+
+        # 3. Ejecutar para porteros y jugadores de campo
+        _ajustar_e_imputar(es_gk, features_gk)
+        _ajustar_e_imputar(es_campo, features_campo)
+
+        return df
+
+
+jugadores = df_jugadores_inicio()
+
+jugadores = imputar_average_rating_regresion(jugadores) ## modificarlo
+
+
+
+
+
+
+
 
 
 
