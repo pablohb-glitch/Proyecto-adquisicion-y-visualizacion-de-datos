@@ -151,7 +151,6 @@ def jugadores_stream():
     df_jugadores["ha_marcado"] = "Sin Gol"
     df_jugadores.loc[df_jugadores["goles"] > 0, "ha_marcado"] = "Marcó Gol"
 
-    # 2. Selectores de filtro directos (sin usar sentencias 'with')
     selecciones_disp = sorted(df_jugadores["seleccion_nacional"].dropna().unique())
     sel_pais = st.multiselect(
         "Filtrar por Selección:",
