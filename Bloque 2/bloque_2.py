@@ -2,34 +2,6 @@ import pandas as pd
 import numpy as np
 import plotly.express as px
 import streamlit as st
-def grafico_barras_partido(eventos):
-    st.subheader("Gráfico de barras de los eventos por partido")
-    partido = st.selectbox("Selecciona un partido por índice:", options=sorted(eventos["index_partido"].unique())) # Selección del partido que se quiere ver
-    cond = (eventos["index_partido"] == partido) # Condición para el filtro
-    valores = eventos[cond] #Filtro para seleccionar unicamente el partido deseado
-    df = pd.crosstab(valores["minuto_evento"], valores["tipo_evento"]) # Creación tabla para contar valores
-    st.bar_chart(df) #Implementación en el streamlit
-
-def mapa_calor(eventos, partidos):
-    st.subheader("Mapa de calor de los eventos por minuto")
-    df = pd.merge(eventos, partidos[["index_partido", "ronda"]], on="index_partido") # Juntamos eventos con la ronda en función del indice del partido
-    tipo_elegido = st.selectbox("Evento elegido:", options=["Todos"] + list(df["tipo_evento"].unique())) # Tipo evento eligido
-    if tipo_elegido != "Todos":
-        df = df[df["tipo_evento"] == tipo_elegido] # Si no se escogen todos los eventos solo se coge uno, hay que filtrar el dataframe
-        
-    # Se crea el gráfico de calor, limitando el eje X para los minutos a 120
-    fig = px.density_heatmap(df, x="minuto_evento", y="tipo_evento", nbinsx=100, color_continuous_scale="Viridis", title="Concentración de Eventos por Minuto")
-    fig.update_layout(xaxis=dict(range=[0, 120]))
-    st.plotly_chart(fig, use_container_width=True)
-
-def grafico_circular(eventos, partidos):
-    st.subheader("Gráfico circular del porcentaje de eventos de cada selección")
-    # Cogemos todas las selecciones que han jugado partidos
-    selecciones = sorted(pd.concat([partidos["seleccion_local"], partidos["seleccion_visitante"]]).unique())   
-    seleccion_elegida = st.selectbox("Selecciona una selección nacional:", options=selecciones) # Seleccion elegida a partir de la lista anterior
-    df = eventos[eventos["seleccion_evento"] == seleccion_elegida] # FIltrado de partidos en función de la selección elegida
-    fig = px.pie(df, names="tipo_evento", hole=0.4, title=f"Eventos de {seleccion_elegida}") # Creación gráfico
-    st.plotly_chart(fig, width="stretch") # Incorporación gráfico a la página de streamlit
 
 def jugadores_stream():
     df_jugadores = pd.read_excel(r'jugadoresWC26.xlsx')
@@ -239,6 +211,35 @@ def jugadores_stream():
 
     st.plotly_chart(fig_bubble, use_container_width=True)
 
+def grafico_barras_partido(eventos):
+    st.subheader("Gráfico de barras de los eventos por partido")
+    partido = st.selectbox("Selecciona un partido por índice:", options=sorted(eventos["index_partido"].unique())) # Selección del partido que se quiere ver
+    cond = (eventos["index_partido"] == partido) # Condición para el filtro
+    valores = eventos[cond] #Filtro para seleccionar unicamente el partido deseado
+    df = pd.crosstab(valores["minuto_evento"], valores["tipo_evento"]) # Creación tabla para contar valores
+    st.bar_chart(df) #Implementación en el streamlit
+
+def mapa_calor(eventos, partidos):
+    st.subheader("Mapa de calor de los eventos por minuto")
+    df = pd.merge(eventos, partidos[["index_partido", "ronda"]], on="index_partido") # Juntamos eventos con la ronda en función del indice del partido
+    tipo_elegido = st.selectbox("Evento elegido:", options=["Todos"] + list(df["tipo_evento"].unique())) # Tipo evento eligido
+    if tipo_elegido != "Todos":
+        df = df[df["tipo_evento"] == tipo_elegido] # Si no se escogen todos los eventos solo se coge uno, hay que filtrar el dataframe
+        
+    # Se crea el gráfico de calor, limitando el eje X para los minutos a 120
+    fig = px.density_heatmap(df, x="minuto_evento", y="tipo_evento", nbinsx=100, color_continuous_scale="Viridis", title="Concentración de Eventos por Minuto")
+    fig.update_layout(xaxis=dict(range=[0, 120]))
+    st.plotly_chart(fig, use_container_width=True)
+
+def grafico_circular(eventos, partidos):
+    st.subheader("Gráfico circular del porcentaje de eventos de cada selección")
+    # Cogemos todas las selecciones que han jugado partidos
+    selecciones = sorted(pd.concat([partidos["seleccion_local"], partidos["seleccion_visitante"]]).unique())   
+    seleccion_elegida = st.selectbox("Selecciona una selección nacional:", options=selecciones) # Seleccion elegida a partir de la lista anterior
+    df = eventos[eventos["seleccion_evento"] == seleccion_elegida] # FIltrado de partidos en función de la selección elegida
+    fig = px.pie(df, names="tipo_evento", hole=0.4, title=f"Eventos de {seleccion_elegida}") # Creación gráfico
+    st.plotly_chart(fig, width="stretch") # Incorporación gráfico a la página de streamlit
+
 def diagrama_cajas_arbitros(eventos, partidos):
     st.subheader("Diagrama de cajas de la distribución de tarjetas rojas de cada árbirtro")
     tarjetas = eventos[eventos["tipo_evento"].isin(["Yellow Card", "Red Card"])] # Para elegir aquellos eventos que son tarjeta
@@ -273,14 +274,20 @@ def indice_intervencion_arbitral(eventos, partidos):
     st.plotly_chart(fig, width="stretch") # Incorporación del gráfico en la página del streamlti
 
 st.header("Bloque 2 proyecto colaborativo")
-jugadores_stream()
+
 partidos = pd.read_excel(r"partidosWC26.xlsx")
 partidos = partidos.rename(columns={"Unnamed: 0":"index_partido"}) # Para renombrar la columna correspondiente a los indices de los partidos
 eventos = pd.read_excel(r"eventosWC26.xlsx")
 jugadores = pd.read_excel(r"jugadoresWC26.xlsx")
 
+st.header("Análisis 1")
 grafico_barras_partido(eventos)
 mapa_calor(eventos, partidos)
 grafico_circular(eventos, partidos)
+
+st.header("Análisis 2")
+jugadores_stream()
+
+st.header("Análisis 3")
 diagrama_cajas_arbitros(eventos, partidos)
 indice_intervencion_arbitral(eventos, partidos)
