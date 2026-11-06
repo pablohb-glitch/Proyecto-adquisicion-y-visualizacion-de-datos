@@ -70,13 +70,12 @@ def jugadores_stream():
         
         col_m1, col_m2 = st.columns(2)
         col_m1.metric("Correlación Lineal (Pearson)", f"{pearson:.3f}")
-    ## 2 grafica
         st.subheader("TOP 15")
 
     def min_max(col):
         rango = col.max() - col.min()
         return (col - col.min()) / rango if rango > 0 else 0
-    # Manejo seguro de minutos para evitar divisiones por 0
+    
     minutos_seguros = df_jugadores["minutos_jugados"].replace(0, pd.NA)
 
     df_jugadores["goles_minuto"] = (df_jugadores["goles"] / minutos_seguros).fillna(0)
@@ -151,6 +150,7 @@ def jugadores_stream():
     df_jugadores["ha_marcado"] = "Sin Gol"
     df_jugadores.loc[df_jugadores["goles"] > 0, "ha_marcado"] = "Marcó Gol"
 
+    # 2. Selectores de filtro directos (sin usar sentencias 'with')
     selecciones_disp = sorted(df_jugadores["seleccion_nacional"].dropna().unique())
     sel_pais = st.multiselect(
         "Filtrar por Selección:",
@@ -177,10 +177,7 @@ def jugadores_stream():
         y="calificacion_media",
         size="valor_mercado",
         color="ha_marcado",
-        color_discrete_map={
-            "Marcó Gol(es)": "#00CC96",  # Verde destacado
-            "Sin Gol": "#636EFA"          # Azul
-        },
+        
         hover_name="nombre_jugador",
         hover_data={
             "seleccion_nacional": True,
