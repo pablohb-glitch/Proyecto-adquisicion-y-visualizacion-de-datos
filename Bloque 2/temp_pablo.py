@@ -11,7 +11,7 @@ def grafico_barras_partido(eventos):
 
 def mapa_calor(eventos, partidos):
     df = pd.merge(eventos, partidos[["index_partido", "ronda"]], on="index_partido") # Juntamos eventos con la ronda en función del indice del partido
-    tipo_elegido = st.sidebar.selectbox("Evento elegido:", options=["Todos"] + list(df["tipo_evento"].unique())) # Tipo evento eligido
+    tipo_elegido = st.selectbox("Evento elegido:", options=["Todos"] + list(df["tipo_evento"].unique())) # Tipo evento eligido
     if tipo_elegido != "Todos":
         df = df[df["tipo_evento"] == tipo_elegido] # Si no se escogen todos los eventos solo se coge uno, hay que filtrar el dataframe
         
