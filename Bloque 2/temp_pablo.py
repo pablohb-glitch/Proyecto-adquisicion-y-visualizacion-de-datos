@@ -40,10 +40,11 @@ def indice_intervencion_arbitral(eventos, partidos):
     pesos = {"Yellow Card": 1.0, "Red Card": 3.0, "VAR Review": 1.0, "Goal": 0.2} # Lista del valor de cada evento
     df = eventos
     # A continuación se crean las opciones que dan a eligir la ronda y la selección
-    df['puntos'] = df['tipo_evento'].map(pesos).fillna(0)
-    indice = df.groupby('index_partido')['puntos'].sum().reset_index(name='indice')    
-    df = pd.merge(partidos, indice, on="index_partido", how="left").fillna({"indice": 0})
-    ronda = st.selectbox("Ronda:", options=["Todas"] + sorted(df["ronda"].dropna().unique().tolist())) 
+    df['puntos'] = df['tipo_evento'].map(pesos).fillna(0) # Asignación de puntos en función de su peso
+    indice = df.groupby('index_partido')['puntos'].sum().reset_index(name='indice') # Suma de los puntos de cada partido
+    df = pd.merge(partidos, indice, on="index_partido", how="left").fillna({"indice": 0}) #Asociación de cad partido con sus puntos
+    # Ahora se da a elegir mediante estas cajas la ronda y selección en especifíco que se desea estudiar
+    ronda = st.selectbox("Ronda:", options=["Todas"] + sorted(df["ronda"].dropna().unique().tolist()))
     sel = st.selectbox("Selección:", options=["Todas"] + sorted(pd.concat([df["seleccion_local"], df["seleccion_visitante"]]).unique().tolist()))
     if ronda != "Todas": 
         df = df[df["ronda"] == ronda]
