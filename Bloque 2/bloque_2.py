@@ -274,14 +274,20 @@ def indice_intervencion_arbitral(eventos, partidos):
     st.plotly_chart(fig, width="stretch") # Incorporación del gráfico en la página del streamlti
 
 st.header("Bloque 2 proyecto colaborativo")
-jugadores_stream()
+
 partidos = pd.read_excel(r"partidosWC26.xlsx")
 partidos = partidos.rename(columns={"Unnamed: 0":"index_partido"}) # Para renombrar la columna correspondiente a los indices de los partidos
 eventos = pd.read_excel(r"eventosWC26.xlsx")
 jugadores = pd.read_excel(r"jugadoresWC26.xlsx")
 
+st.header("Análisis 1")
 grafico_barras_partido(eventos)
 mapa_calor(eventos, partidos)
 grafico_circular(eventos, partidos)
+
+st.header("Análisis 2")
+jugadores_stream()
+
+st.header("Análisis 3")
 diagrama_cajas_arbitros(eventos, partidos)
 indice_intervencion_arbitral(eventos, partidos)
