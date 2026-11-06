@@ -240,7 +240,7 @@ def df_eventos_inicio()->pd.DataFrame:
     # Para empezar redondeamos los valores decimales
     match_register["minuto_evento"] = match_register["minuto_evento"].round().astype(int)
     # Luego buscamos los valores no admisibles como negativos o superiores al límite de tiempo de un partido y mediante una imputación por interpolación los arreglamos
-    
+
     return match_register
 
 def limpiar_fechas(columna):
@@ -362,14 +362,17 @@ def df_partidos_inicio()->pd.DataFrame:
     partidos["arbitro_partido"] = partidos["arbitro_partido"].fillna(moda_arbitros)
     partidos["fecha_partido"] = partidos["fecha_partido"].astype(str).apply(limpiar_fechas)
 
+    partidos.index = partidos.index + 1 # Para corregir el indice de partidos, que debe empezar en 1
+    partidos.index.name = "index_partidos"
+
     return partidos
 
-jugadores = df_jugadores_inicio()
+if __name__ == "__main__":
 
-eventos = df_eventos_inicio()
+    jugadores = df_jugadores_inicio()
+    eventos = df_eventos_inicio()
+    partidos = df_partidos_inicio()
 
-partidos = df_partidos_inicio()
-
-partidos.to_excel("partidosWC26.xlsx", index=True)
-eventos.to_excel("eventosWC26.xlsx", index=True)
-jugadores.to_excel("jugadoresWC26.xlsx", index=True)
+    partidos.to_excel("partidosWC26.xlsx", index=True)
+    eventos.to_excel("eventosWC26.xlsx", index=True)
+    jugadores.to_excel("jugadoresWC26.xlsx", index=True)
