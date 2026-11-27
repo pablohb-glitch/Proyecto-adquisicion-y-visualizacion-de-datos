@@ -6,10 +6,7 @@ import streamlit as st
 def jugadores_stream():
     df_jugadores = pd.read_excel(r'jugadoresWC26.xlsx')
     print(df_jugadores.columns)
-    st.set_page_config(
-        page_title="Analisis jugadores Mundial",
-        layout='centered',
-    )
+
     st.subheader("Filtros del Analisis")
     df_180 = df_jugadores[df_jugadores['minutos_jugados']>=180].copy()
 
