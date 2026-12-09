@@ -1,0 +1,1250 @@
+id,nombre,fecha_nacimiento,posicion,seleccion
+3160,Fernando Muslera,1986-06-16,Goalkeeper,Uruguay
+30210,Santiago Mele,1997-09-06,Goalkeeper,Uruguay
+30386,Sergio Rochet,1993-03-23,Goalkeeper,Uruguay
+3165,Guillermo Varela,1993-03-24,Defence,Uruguay
+28292,Ronald Araújo,1999-03-07,Defence,Uruguay
+28326,Sebastían Cáceres,1999-08-18,Defence,Uruguay
+28426,Matías Viña,1997-11-09,Defence,Uruguay
+28740,Joaquín Piquerez,1998-08-24,Defence,Uruguay
+28770,Maximiliano Araújo,2000-02-15,Defence,Uruguay
+32754,Mathías Olivera,1997-10-31,Defence,Uruguay
+32767,Santiago Bueno,1998-11-09,Defence,Uruguay
+213277,José Giménez,1995-01-20,Defence,Uruguay
+96,Federico Valverde,1998-07-22,Midfield,Uruguay
+1244,Giorgian De Arrascaeta,1994-06-01,Midfield,Uruguay
+2041,Rodrigo Bentancur,1997-06-25,Midfield,Uruguay
+28549,Manuel Ugarte,2001-04-11,Midfield,Uruguay
+121007,Rodrigo Zalazar,1999-08-12,Midfield,Uruguay
+130957,Emiliano Martínez,1999-08-17,Midfield,Uruguay
+152435,Juan Sanabria,2000-03-29,Midfield,Uruguay
+168795,Nicolas de la Cruz,1997-06-01,Midfield,Uruguay
+11206,Rodrigo Aguirre,1994-10-01,Offence,Uruguay
+28612,Darwin Núñez,1999-06-24,Offence,Uruguay
+28614,Agustín Canobbio,1998-10-01,Offence,Uruguay
+28618,Brian Rodríguez,2000-05-20,Offence,Uruguay
+112678,Federico Viñas,1998-06-30,Offence,Uruguay
+122506,Facundo Pellistri,2001-12-20,Offence,Uruguay
+316,Oliver Baumann,1990-06-02,Goalkeeper,Germany
+341,Manuel Neuer,1986-03-27,Goalkeeper,Germany
+6491,Alexander Nübel,1996-09-30,Goalkeeper,Germany
+149,Jonathan Tah,1996-02-11,Defence,Germany
+379,Waldemar Anton,1996-07-20,Defence,Germany
+3177,Antonio Rüdiger,1993-03-03,Defence,Germany
+9905,David Raum,1998-04-22,Defence,Germany
+75539,Nico Schlotterbeck,1999-12-01,Defence,Germany
+142732,Malick Thiaw,2001-08-08,Defence,Germany
+184533,Nathaniel Brown,2003-06-16,Defence,Germany
+320,Nadiem Amiri,1996-10-27,Midfield,Germany
+359,Joshua Kimmich,1995-02-08,Midfield,Germany
+3181,Leon Goretzka,1995-02-06,Midfield,Germany
+8273,Pascal Groß,1991-06-15,Midfield,Germany
+19334,Florian Wirtz,2003-05-03,Midfield,Germany
+101074,Felix Kalu Nmecha,2000-10-10,Midfield,Germany
+128565,Angelo Stiller,2001-04-04,Midfield,Germany
+144393,Jamal Musiala,2003-02-26,Midfield,Germany
+202665,Aleksandar Pavlović,2004-05-03,Midfield,Germany
+212636,Assan Ouédraogo,2006-05-09,Midfield,Germany
+171,Kai Havertz,1999-06-11,Offence,Germany
+3184,Leroy Sané,1996-01-11,Offence,Germany
+6928,Deniz Undav,1996-07-19,Offence,Germany
+123333,Jamie Leweling,2001-02-26,Offence,Germany
+133547,Nick Woltemade,2002-02-14,Offence,Germany
+133903,Maximilian Beier,2002-10-17,Offence,Germany
+4832,David Raya,1995-09-15,Goalkeeper,Spain
+32570,Unai Simón,1997-06-11,Goalkeeper,Spain
+152506,Joan García,2001-05-04,Goalkeeper,Spain
+70,Marcos Llorente,1995-01-30,Defence,Spain
+7884,Aymeric Laporte,1994-05-27,Defence,Spain
+15863,Cucurella,1998-07-22,Defence,Spain
+16739,Alejandro Grimaldo,1995-09-20,Defence,Spain
+81037,Pedro Porro,1999-09-13,Defence,Spain
+101345,Eric García,2001-01-09,Defence,Spain
+176745,Marc Pubill,2003-06-20,Defence,Spain
+217540,Pau Cubarsí,2007-01-22,Defence,Spain
+22,Fabián Ruiz,1996-04-03,Midfield,Spain
+3199,Rodri,1996-06-22,Midfield,Spain
+7935,Mikel Merino,1996-06-22,Midfield,Spain
+23132,Dani Olmo,1998-05-07,Midfield,Spain
+115035,Martín Zubimendi,1999-02-02,Midfield,Spain
+133860,Pedri,2002-11-25,Midfield,Spain
+171992,Pablo Gavira,2004-08-05,Midfield,Spain
+213278,Álex Baena,2001-07-20,Midfield,Spain
+32056,Borja Iglesias,1993-01-17,Offence,Spain
+33154,Ferrán Torres,2000-02-29,Offence,Spain
+152505,Yeremi Pino,2002-10-20,Offence,Spain
+157135,Nico Williams,2002-07-12,Offence,Spain
+180137,Mikel Oyarzabal,1997-04-21,Offence,Spain
+202283,Lamine Yamal,2007-07-13,Offence,Spain
+273423,Víctor Muñoz,2003-07-13,Offence,Spain
+28294,Gastón Olveira,1993-04-21,Goalkeeper,Paraguay
+169622,Roberto Fernández,1988-03-29,Goalkeeper,Paraguay
+270728,Orlando Gill,2000-06-11,Goalkeeper,Paraguay
+1436,Fabián Balbuena,1991-08-23,Defence,Paraguay
+1741,Gustavo Gómez,1993-05-06,Defence,Paraguay
+8395,Júnior Alonso,1993-02-09,Defence,Paraguay
+46491,Omar Alderete,1996-12-26,Defence,Paraguay
+141752,Juan Cáceres,2000-06-01,Defence,Paraguay
+172169,Gustavo Velázquez,1991-04-17,Defence,Paraguay
+178832,José Canale,1996-07-20,Defence,Paraguay
+274608,Alexandro Maidana,2005-07-26,Defence,Paraguay
+46467,Andrés Cubas,1996-05-11,Midfield,Paraguay
+57316,Kaku,1995-01-11,Midfield,Paraguay
+76861,Miguel Almirón,1994-02-10,Midfield,Paraguay
+119594,Mauricio,2001-06-22,Midfield,Paraguay
+122397,Braian Ojeda,2000-06-27,Midfield,Paraguay
+165622,Matías Galarza,2002-02-11,Midfield,Paraguay
+168949,Julio Enciso,2004-01-23,Midfield,Paraguay
+168954,Damian Bobadilla,2001-07-11,Midfield,Paraguay
+178951,Diego Gómez,2003-03-27,Midfield,Paraguay
+14,Antonio Sanabria,1996-03-04,Offence,Paraguay
+59693,Gabriel Ávalos,1990-10-12,Offence,Paraguay
+114353,Isidro Pitta,1999-08-14,Offence,Paraguay
+140647,Ramón Sosa,1999-08-31,Offence,Paraguay
+191772,Gustavo Caballero,2001-09-21,Offence,Paraguay
+250206,Alex Arce,1995-06-16,Offence,Paraguay
+6,Géronimo Rulli,1992-05-20,Goalkeeper,Argentina
+3141,Emiliano Martínez,1992-09-02,Goalkeeper,Argentina
+46554,Juan Musso,1994-05-06,Goalkeeper,Argentina
+3205,Nicolás Otamendi,1988-02-12,Defence,Argentina
+3208,Nicolás Tagliafico,1992-08-31,Defence,Argentina
+11667,Gonzalo Montiel,1997-01-01,Defence,Argentina
+45735,Christian Romero,1998-04-27,Defence,Argentina
+46125,Facundo Medina,1999-05-28,Defence,Argentina
+46451,Lisandro Martínez,1998-01-18,Defence,Argentina
+46452,Nahuel Molina,1998-04-06,Defence,Argentina
+82020,Leonardo Balerdi,1999-01-26,Defence,Argentina
+2127,Rodrigo de Paul,1994-05-24,Midfield,Argentina
+3214,Leandro Paredes,1994-06-29,Midfield,Argentina
+3216,Giovani Lo Celso,1996-04-09,Midfield,Argentina
+11720,Exequiel Palacios,1998-10-05,Midfield,Argentina
+45681,Alexis Mac Allister,1998-12-24,Midfield,Argentina
+79953,Thiago Almada,2001-04-26,Midfield,Argentina
+102603,Enzo Fernández,2001-01-17,Midfield,Argentina
+170261,Valentin Barco,2004-07-23,Midfield,Argentina
+203511,Nico Paz,2004-09-08,Midfield,Argentina
+3218,Lionel Messi,1987-06-24,Offence,Argentina
+3220,Lautaro Martínez,1997-08-22,Offence,Argentina
+45680,Nicolás González,1998-04-06,Offence,Argentina
+98571,Julián Álvarez,2000-01-31,Offence,Argentina
+170698,José Manuel López,2000-12-06,Offence,Argentina
+171964,Giuliano Simeone,2002-12-18,Offence,Argentina
+495,Lawrence Ati-Zigi,1996-11-29,Goalkeeper,Ghana
+137390,Joseph Anang,2000-06-08,Goalkeeper,Ghana
+277336,Benjamin Asare,1992-07-13,Goalkeeper,Ghana
+6499,Abdul Rahman Baba,1994-07-02,Defence,Ghana
+7442,Derrick Luckassen,1995-07-03,Defence,Ghana
+16340,Gideon Mensah,1998-07-18,Defence,Ghana
+25641,Abdul Mumin,1998-06-06,Defence,Ghana
+128235,Jerome Opoku,1998-10-14,Defence,Ghana
+147893,Alidu Seidu,2000-06-04,Defence,Ghana
+153924,Marvin Senaya,2001-01-28,Defence,Ghana
+191269,Jonas Adjei Adjetey,2003-12-13,Defence,Ghana
+202896,Kojo Peprah Oppong,2004-06-04,Defence,Ghana
+110,Thomas Partey,1993-06-13,Midfield,Ghana
+8470,Elisha Owusu,1997-11-07,Midfield,Ghana
+79960,Kwasi Sibo,1998-06-24,Midfield,Ghana
+175747,Augustine Boakye,2000-11-03,Midfield,Ghana
+262187,Caleb Yirenkyi,2006-01-15,Midfield,Ghana
+4417,Antoine Semenyo,2000-01-07,Offence,Ghana
+6389,Brandon Thomas-Asante,1998-12-29,Offence,Ghana
+7984,Jordan Ayew,1991-09-11,Offence,Ghana
+32629,Iñaki Williams,1994-06-15,Offence,Ghana
+142140,Kamal Deen Sulemana,2002-02-15,Offence,Ghana
+184726,Ernest Nuamah,2003-11-01,Offence,Ghana
+187162,Abdul Issahaku,2004-03-08,Offence,Ghana
+193596,Christopher Bonsu Baah,2004-12-14,Offence,Ghana
+218805,Prince Adu,2003-09-23,Offence,Ghana
+1170,Weverton,1987-12-13,Goalkeeper,Brazil
+1795,Alisson Becker,1992-10-02,Goalkeeper,Brazil
+3222,Ederson,1993-08-17,Goalkeeper,Brazil
+1081,Roger Ibañez,1998-11-23,Defence,Brazil
+1106,Bremer,1997-03-18,Defence,Brazil
+2028,Alex Sandro,1991-01-26,Defence,Brazil
+3225,Marquinhos,1994-05-14,Defence,Brazil
+6517,Douglas Santos,1994-03-22,Defence,Brazil
+7881,Danilo Luiz da Silva,1991-07-15,Defence,Brazil
+11192,Léo Pereira,1996-01-31,Defence,Brazil
+23128,Gabriel Magalhães,1997-12-19,Defence,Brazil
+179164,Wesley,2003-09-06,Defence,Brazil
+1543,Lucas Paquetá,1997-08-27,Midfield,Brazil
+1684,Bruno Guimarães,1997-11-16,Midfield,Brazil
+3231,Casemiro,1992-02-23,Midfield,Brazil
+8491,Neymar,1992-02-05,Midfield,Brazil
+8749,Fabinho,1993-10-23,Midfield,Brazil
+149704,Danilo dos Santos de Oliveira,2001-04-29,Midfield,Brazil
+1556,Vinicius Junior,2000-07-12,Offence,Brazil
+30842,Matheus Cunha,1999-05-27,Offence,Brazil
+37428,Raphinha,1996-12-14,Offence,Brazil
+61450,Martinelli,2001-06-18,Offence,Brazil
+138230,Thiago,2001-06-26,Offence,Brazil
+145539,Luiz Henrique,2001-01-02,Offence,Brazil
+188487,Endrick,2006-07-21,Offence,Brazil
+203356,Rayan,2006-08-03,Offence,Brazil
+15899,José Sá,1993-01-17,Goalkeeper,Portugal
+32014,Rui Silva,1994-02-07,Goalkeeper,Portugal
+37362,Diogo Costa,1999-09-19,Goalkeeper,Portugal
+2000,João Cancelo,1994-05-27,Defence,Portugal
+10183,Rúben Dias,1997-05-14,Defence,Portugal
+15862,Nélson Semedo,1993-11-16,Defence,Portugal
+15905,Diogo Dalot,1999-03-18,Defence,Portugal
+91512,Matheus Nunes,1998-08-27,Defence,Portugal
+144570,Nuno Mendes,2002-06-19,Defence,Portugal
+145357,Gonçalo Inácio,2001-08-25,Defence,Portugal
+177842,Tomas Araujo,2002-05-16,Defence,Portugal
+178769,Renato Veiga,2003-07-29,Defence,Portugal
+3254,Bernardo Silva,1994-08-10,Midfield,Portugal
+3255,Rúben Neves,1997-03-13,Midfield,Portugal
+3257,Bruno Fernandes,1994-09-08,Midfield,Portugal
+140814,Samuel Almeida Costa,2000-11-27,Midfield,Portugal
+178722,Vitinha,2000-02-13,Midfield,Portugal
+190877,Joao Neves,2004-09-27,Midfield,Portugal
+44,Cristiano Ronaldo,1985-02-05,Offence,Portugal
+2074,Pedro Neto,2000-03-09,Offence,Portugal
+3259,Gonçalo Guedes,1996-11-29,Offence,Portugal
+15892,Rafael Leão,1999-06-10,Offence,Portugal
+37332,Trincão,1999-12-29,Offence,Portugal
+39265,João Félix,1999-11-10,Offence,Portugal
+101431,Gonçalo Ramos,2001-06-20,Offence,Portugal
+150791,Francisco Conceição,2002-12-14,Offence,Portugal
+48729,Keisuke Ōsako,1999-07-28,Goalkeeper,Japan
+118920,Zion Suzuki,2002-08-21,Goalkeeper,Japan
+161335,Tomoki Hayakawa,1999-03-03,Goalkeeper,Japan
+3264,Yūto Nagatomo,1986-09-12,Defence,Japan
+9034,Takehiro Tomiyasu,1998-11-05,Defence,Japan
+48657,Hiroki Ito,1999-05-12,Defence,Japan
+48670,Yukinari Sugawara,2000-06-28,Defence,Japan
+48902,Ko Itakura,1997-01-27,Defence,Japan
+49097,Shogo Taniguchi,1991-07-15,Defence,Japan
+113230,Ayumu Seko,2000-06-07,Defence,Japan
+113595,Tsuyoshi Watanabe,1997-02-05,Defence,Japan
+181210,Junnosuke Suzuki,2003-07-12,Defence,Japan
+6716,Daichi Kamada,1996-08-05,Midfield,Japan
+49105,Ao Tanaka,1998-09-10,Midfield,Japan
+114809,Kaishu Sano,2000-12-30,Midfield,Japan
+7531,Ritsu Doan,1998-06-16,Offence,Japan
+44017,Daizen Maeda,1997-10-20,Offence,Japan
+48555,Takefusa Kubo,2001-06-04,Offence,Japan
+48595,Keito Nakamura,2000-07-28,Offence,Japan
+48659,Koki Ogawa,1997-08-08,Offence,Japan
+48988,Shuto Machino,1999-09-30,Offence,Japan
+49080,Junya Ito,1993-03-09,Offence,Japan
+119460,Ayase Ueda,1998-08-28,Offence,Japan
+145293,Yuito Suzuki,2001-10-25,Offence,Japan
+247160,Kento Shiogai,2005-03-26,Offence,Japan
+274204,Keisuke Goto,2005-06-03,Offence,Japan
+3285,Guillermo Ochoa,1985-07-13,Goalkeeper,Mexico
+39540,Carlos Acevedo,1996-04-19,Goalkeeper,Mexico
+177674,José Rangel,2000-02-25,Goalkeeper,Mexico
+3298,Jesús Gallardo,1994-08-15,Defence,Mexico
+39246,César Montes,1997-02-24,Defence,Mexico
+39330,Johan Vásquez,1998-10-22,Defence,Mexico
+39546,Jorge Sánchez,1997-12-10,Defence,Mexico
+84096,Israel Reyes,2000-05-23,Defence,Mexico
+246145,Mateo Chávez,2004-05-12,Defence,Mexico
+3293,Edson Álvarez,1997-10-24,Midfield,Mexico
+38786,Orbelín Pineda,1996-03-24,Midfield,Mexico
+39587,Luis Chávez,1996-01-15,Midfield,Mexico
+39927,Luis Romo,1995-06-05,Midfield,Mexico
+76356,Erik Lira,2000-05-08,Midfield,Mexico
+99992,Álvaro Fidalgo,1997-04-09,Midfield,Mexico
+144457,Brian Gutiérrez,2003-06-17,Midfield,Mexico
+170442,Obed Vargas,2005-08-05,Midfield,Mexico
+264596,Gilberto Mora,2008-10-14,Midfield,Mexico
+3305,Raúl Jiménez,1991-05-05,Offence,Mexico
+39237,Julián Quiñones,1997-03-24,Offence,Mexico
+39472,Roberto Alvarado,1998-09-07,Offence,Mexico
+39635,Santiago Giménez,2001-04-18,Offence,Mexico
+39667,Alexis Vega,1997-11-25,Offence,Mexico
+39833,Guillermo Martínez,1995-03-15,Offence,Mexico
+98820,César Huerta,2000-12-03,Offence,Mexico
+229284,Armando González,2003-04-20,Offence,Mexico
+3309,Jordan Pickford,1994-03-07,Goalkeeper,England
+5457,Dean Henderson,1997-03-12,Goalkeeper,England
+153874,James Trafford,2002-10-10,Goalkeeper,England
+3313,John Stones,1994-05-28,Defence,England
+4870,Dan Burn,1992-05-09,Defence,England
+6317,Ezri Konsa,1997-10-23,Defence,England
+7810,Trevoh Chalobah,1999-07-05,Defence,England
+56628,Reece James,1999-12-08,Defence,England
+80775,Djed Spence,2000-08-09,Defence,England
+118489,Marc Guéhi,2000-07-13,Defence,England
+176718,Jarell Quansah,2003-01-29,Defence,England
+206743,Nico O'Reilly,2005-03-21,Defence,England
+3320,Jordan Henderson,1990-06-17,Midfield,England
+4032,Eberechi Eze,1998-06-29,Midfield,England
+8215,Declan Rice,1999-01-14,Midfield,England
+82140,Morgan Rogers,2002-07-26,Midfield,England
+107330,Elliot Anderson,2002-11-06,Midfield,England
+125010,Jude Bellingham,2003-06-29,Midfield,England
+190797,Kobbie Mainoo,2005-04-19,Midfield,England
+3331,Marcus Rashford,1997-10-31,Offence,England
+4444,Ollie Watkins,1995-12-30,Offence,England
+5453,Ivan Toney,1996-03-16,Offence,England
+7848,Anthony Gordon,2001-02-24,Offence,England
+8004,Harry Kane,1993-07-28,Offence,England
+99813,Bukayo Saka,2001-09-05,Offence,England
+167720,Noni Madueke,2002-03-10,Offence,England
+76936,Matt Turner,1994-06-24,Goalkeeper,United States
+113261,Matt Freese,1998-09-02,Goalkeeper,United States
+167172,Chris Brady,2004-03-03,Goalkeeper,United States
+3927,Antonee Robinson,1997-08-08,Defence,United States
+3956,Tim Ream,1987-10-05,Defence,United States
+8492,Tim Weah,2000-02-22,Defence,United States
+76866,Miles Robinson,1997-03-14,Defence,United States
+77185,Auston Trusty,1998-08-12,Defence,United States
+77803,Mark McKenzie,1999-02-25,Defence,United States
+82442,Joseph Scally,2002-12-31,Defence,United States
+97534,Sergiño Dest,2000-11-03,Defence,United States
+99856,Chris Richards,2000-03-28,Defence,United States
+177823,Alex Freeman,2004-08-09,Defence,United States
+6507,Weston McKennie,1998-08-28,Midfield,United States
+77029,Cristian Roldan,1995-06-03,Midfield,United States
+77596,Tyler Adams,1999-02-14,Midfield,United States
+113262,Brenden Aaronson,2000-10-22,Midfield,United States
+136733,Gio Reyna,2002-11-13,Midfield,United States
+140416,Sebastian Berhalter,2001-05-17,Midfield,United States
+144470,Malik Tillman,2002-05-28,Midfield,United States
+145,Christian Pulisic,1998-09-18,Offence,United States
+10076,Haji Wright,1998-03-27,Offence,United States
+39023,Alejandro Zendejas,1998-02-07,Offence,United States
+119731,Ricardo Pepi,2003-01-09,Offence,United States
+131040,Folarin Balogun,2001-07-03,Offence,United States
+192180,Max Arfsten,2001-04-19,Offence,United States
+166683,Seung-Gyu Kim,1990-09-30,Goalkeeper,South Korea
+189673,Bum-keun Song,1997-10-15,Goalkeeper,South Korea
+189775,Hyeon-woo Jo,1991-09-25,Goalkeeper,South Korea
+168299,Min-Jae Kim,1996-11-15,Defence,South Korea
+171221,Moon-hwan Kim,1995-08-01,Defence,South Korea
+217715,Han-bum Lee,2002-06-17,Defence,South Korea
+243858,Young-woo Seol,1998-12-05,Defence,South Korea
+244407,Jin-seob Park,1995-10-23,Defence,South Korea
+246906,Tae-hyeon Kim,2000-09-17,Defence,South Korea
+254209,Gi-hyuk Lee,2000-07-07,Defence,South Korea
+282051,Tae-seok Lee,2002-07-28,Defence,South Korea
+295846,Cho Wi-Je,2001-08-25,Defence,South Korea
+151888,Jens Castrop,2003-07-29,Midfield,South Korea
+170561,In-beom Hwang,1996-09-20,Midfield,South Korea
+177318,Dong-gyeong Lee,1997-09-20,Midfield,South Korea
+179889,Jae-sung Lee,1992-08-10,Midfield,South Korea
+189741,Jin-Gyu Kim,1997-02-24,Midfield,South Korea
+189752,Seung-Ho Paik,1997-03-17,Midfield,South Korea
+213217,Kang-in Lee,2001-02-19,Midfield,South Korea
+217655,Joon-ho Bae,2003-08-21,Midfield,South Korea
+3354,Hwang Heechan,1996-01-26,Offence,South Korea
+170281,Heung-min Son,1992-07-08,Offence,South Korea
+189665,Hyun-jun Yang,2002-05-25,Offence,South Korea
+189762,Gue-Sung Cho,1998-01-25,Offence,South Korea
+191295,Hyun-Gyu Oh,2001-04-12,Offence,South Korea
+261683,Ji-sung Eom,2002-05-09,Offence,South Korea
+8316,Brice Samba,1994-04-25,Goalkeeper,France
+8390,Mike Maignan,1995-07-03,Goalkeeper,France
+188389,Robin Risser,2004-12-02,Goalkeeper,France
+71,Theo Hernández,1997-10-06,Defence,France
+3359,Lucas Digne,1993-07-20,Defence,France
+3365,Lucas Hernández,1996-02-14,Defence,France
+8499,Jules Koundé,1998-11-12,Defence,France
+9541,Dayot Upamecano,1998-10-27,Defence,France
+9542,Ibrahima Konaté,1999-05-25,Defence,France
+80171,William Saliba,2001-03-24,Defence,France
+82351,Maxence Lacroix,2000-04-06,Defence,France
+152498,Malo Gusto,2003-05-19,Defence,France
+3367,N'Golo Kanté,1991-03-29,Midfield,France
+3368,Adrien Rabiot,1995-04-03,Midfield,France
+8514,Aurélien Tchouameni,2000-01-27,Midfield,France
+102395,Manu Koné,2001-05-17,Midfield,France
+133242,Rayan Cherki,2003-08-17,Midfield,France
+186089,Warren Zaïre-Emery,2006-03-08,Midfield,France
+641,Jean-Philippe Mateta,1997-06-28,Offence,France
+3373,Ousmane Dembélé,1997-05-15,Offence,France
+3374,Kylian Mbappé,1998-12-20,Offence,France
+8685,Marcus Thuram-Ulien,1997-08-06,Offence,France
+113765,Michael Olise,2001-12-12,Offence,France
+172762,Bradley Barcola,2002-09-02,Offence,France
+175701,Maghnes Akliouche,2002-02-25,Offence,France
+177522,Desire Doue,2005-06-03,Offence,France
+33986,Ronwen Williams,1992-01-21,Goalkeeper,South Africa
+34123,Sipho Chaine,1996-12-14,Goalkeeper,South Africa
+34456,Ricardo Goss,1994-04-02,Goalkeeper,South Africa
+33994,Aubrey Modiba,1995-07-22,Defence,South Africa
+34481,Nkosinathi Sibisi,1995-09-22,Defence,South Africa
+74101,Khuliso Mudau,1995-04-26,Defence,South Africa
+217832,Olwethu Makhanya,2004-04-30,Defence,South Africa
+245836,Bradley Cross,2001-01-30,Defence,South Africa
+277223,Samukelo Kabini,2004-03-15,Defence,South Africa
+279850,Ime Okon,2004-02-20,Defence,South Africa
+285992,Mbekezeli Mbokazi,2005-09-19,Defence,South Africa
+286005,Khulumani Ndamane,2004-02-05,Defence,South Africa
+287754,Tholo Matuludi,1999-01-14,Defence,South Africa
+33954,Themba Zwane,1989-08-03,Midfield,South Africa
+34012,Teboho Mokoena,1997-01-24,Midfield,South Africa
+133788,Sphephelo Sithole,1999-03-03,Midfield,South Africa
+147928,Jayden Adams,2001-05-05,Midfield,South Africa
+277299,Thalente Mbatha,2000-03-06,Midfield,South Africa
+286003,Kamogelo Sebelebele,2002-07-21,Midfield,South Africa
+34760,Lyle Foster,2000-09-04,Offence,South Africa
+118915,Oswin Appollis,2001-08-25,Offence,South Africa
+124636,Iqraam Rayners,1995-12-19,Offence,South Africa
+245495,Thapelo Maseko,2003-11-11,Offence,South Africa
+245511,Evidence Makgopa,2000-06-05,Offence,South Africa
+270771,Relebohile Mofokeng,2004-10-23,Offence,South Africa
+287753,Tshepang Moremi,2000-10-02,Offence,South Africa
+3871,Luca Zidane,1998-05-13,Goalkeeper,Algeria
+130440,Oussama Benbout,1994-10-11,Goalkeeper,Algeria
+171469,Melvin Mastil,2000-02-19,Goalkeeper,Algeria
+19,Aïssa Mandi,1991-10-22,Defence,Algeria
+8642,Rayan Aït Nouri,2001-06-06,Defence,Algeria
+8805,Ramy Bensebaini,1995-04-16,Defence,Algeria
+116150,Samir Chergui,1999-02-06,Defence,Algeria
+147891,Jaouen Hadjam,2003-03-26,Defence,Algeria
+160756,Rafik Belghali,2002-06-07,Defence,Algeria
+245545,Zinédine Belaïd,1999-03-20,Defence,Algeria
+245574,Amine Tougai,2000-01-22,Defence,Algeria
+295347,Achref Abada,1999-06-15,Defence,Algeria
+6503,Nabil Bentaleb,1994-11-24,Midfield,Algeria
+8466,Houssem Aouar,1998-06-30,Midfield,Algeria
+123508,Hicham Boudaoui,1999-09-23,Midfield,Algeria
+124715,Ramiz Zerrouki,1998-05-26,Midfield,Algeria
+178658,Fares Chaïbi,2002-11-28,Midfield,Algeria
+202532,Ibrahim Maza,2005-11-24,Midfield,Algeria
+261523,Yacine Titraoui,2003-07-26,Midfield,Algeria
+293057,Adil Boulbina,2003-05-02,Midfield,Algeria
+8069,Riyad Mahrez,1991-02-21,Offence,Algeria
+8476,Amine Gouiri,2000-02-16,Offence,Algeria
+180827,Mohammed Amoura,2000-05-09,Offence,Algeria
+192676,Nadhir Benbouali,2000-04-17,Offence,Algeria
+244466,Anis Moussa,2002-02-11,Offence,Algeria
+245324,Farés Ghedjemis,2002-09-06,Offence,Algeria
+3403,Maty Ryan,1992-04-08,Goalkeeper,Australia
+4697,Paul Izzo,1995-01-06,Goalkeeper,Australia
+177427,Patrick Beach,2003-08-06,Goalkeeper,Australia
+3407,Aziz Behich,1990-12-16,Defence,Australia
+3410,Miloš Degenek,1994-04-28,Defence,Australia
+4563,Kai Trewin,2001-05-18,Defence,Australia
+4795,Jacob Italiano,2001-07-30,Defence,Australia
+5432,Cameron Burgess,1995-10-21,Defence,Australia
+11636,Harry Souttar,1998-10-22,Defence,Australia
+56254,Jason Geria,1993-05-10,Defence,Australia
+176299,Jordan Bos,2002-10-29,Defence,Australia
+176730,Alessandro Circati,2003-10-10,Defence,Australia
+270733,Lucas Herrington,2007-09-05,Defence,Australia
+3421,Jackson Irvine,1993-03-07,Midfield,Australia
+4635,Connor Metcalfe,1999-11-05,Midfield,Australia
+7528,Ajdin Hrustic,1996-07-05,Midfield,Australia
+8053,Aiden O'Neill,1998-07-04,Midfield,Australia
+76250,Cameron Devlin,1998-06-07,Midfield,Australia
+263718,Paul Okon-Engstler,2005-01-24,Midfield,Australia
+3420,Mathew Leckie,1991-02-04,Offence,Australia
+45143,Awer Mabil,1995-09-15,Offence,Australia
+141451,Mohamed Toure,2004-03-26,Offence,Australia
+167783,Nishan Velupillay,2001-05-07,Offence,Australia
+175891,Cristian Volpato,2003-11-15,Offence,Australia
+176991,Nestor Irankunda,2006-02-09,Offence,Australia
+181753,Tete Yengi,2000-11-28,Offence,Australia
+48418,Max Crocombe,1993-08-12,Goalkeeper,New Zealand
+80167,Michael Woud,1999-01-16,Goalkeeper,New Zealand
+176204,Alex Paulsen,2002-07-04,Goalkeeper,New Zealand
+4690,Liberato Cacace,2000-09-27,Defence,New Zealand
+11392,Tommy Smith,1990-03-31,Defence,New Zealand
+77036,Michael Boxall,1988-08-18,Defence,New Zealand
+111787,Francis De Vries,1994-11-28,Defence,New Zealand
+113754,Callan Elliot,1999-07-07,Defence,New Zealand
+125116,Tim Payne,1994-01-10,Defence,New Zealand
+146549,Nando Pijnaker,1999-02-25,Defence,New Zealand
+176993,Finn Surman,2003-09-23,Defence,New Zealand
+177602,Ben Old,2002-08-13,Defence,New Zealand
+214425,Tyler Bindon,2005-01-27,Defence,New Zealand
+4680,Alex Rufer,1996-06-12,Midfield,New Zealand
+4684,Sarpreet Singh,1999-02-20,Midfield,New Zealand
+7723,Ryan Thomas,1994-12-20,Midfield,New Zealand
+118981,Elijah Just,2000-05-01,Midfield,New Zealand
+125117,Callum McCowatt,1999-04-30,Midfield,New Zealand
+144646,Joe Bell,1999-04-27,Midfield,New Zealand
+156513,Marko Stamenic,2002-02-19,Midfield,New Zealand
+218039,Lachlan Bayliss,2002-07-24,Midfield,New Zealand
+4593,Kosta Barbarouses,1990-02-19,Offence,New Zealand
+4693,Logan Rogerson,1998-05-28,Offence,New Zealand
+8057,Chris Wood,1991-12-07,Offence,New Zealand
+82829,Ben Waine,2001-06-11,Offence,New Zealand
+261259,Jesse Randall,2002-08-19,Offence,New Zealand
+334,Gregor Kobel,1997-12-06,Goalkeeper,Switzerland
+9534,Yvon Mvogo,1994-06-06,Goalkeeper,Switzerland
+205190,Marvin Keller,2002-07-03,Goalkeeper,Switzerland
+143,Manuel Akanji,1995-07-19,Defence,Switzerland
+1745,Ricardo Rodriguez,1992-08-25,Defence,Switzerland
+2114,Silvan Widmer,1993-03-05,Defence,Switzerland
+3475,Nico Elvedi,1996-09-30,Defence,Switzerland
+30823,Eray Cömert,1998-02-04,Defence,Switzerland
+50215,Miro Muheim,1998-03-24,Defence,Switzerland
+169297,Aurele Amenda,2003-07-31,Defence,Switzerland
+176711,Luca Jaquez,2003-06-02,Defence,Switzerland
+1841,Remo Freuler,1992-04-15,Midfield,Switzerland
+3477,Granit Xhaka,1992-09-27,Midfield,Switzerland
+6687,Denis Zakaria,1996-11-20,Midfield,Switzerland
+16265,Michel Aebischer,1997-01-06,Midfield,Switzerland
+16275,Djibril Sow,1997-02-06,Midfield,Switzerland
+16281,Christian Fassnacht,1993-11-11,Midfield,Switzerland
+144909,Ardon Jasari,2002-07-30,Midfield,Switzerland
+152692,Fabian Rieder,2002-02-16,Midfield,Switzerland
+212309,Johan Manzambi,2005-10-14,Midfield,Switzerland
+3483,Breel Embolo,1997-02-14,Offence,Switzerland
+16058,Noah Okafor,2000-05-24,Offence,Switzerland
+30780,Cédric Itten,1996-12-27,Offence,Switzerland
+31913,Ruben Vargas,1998-08-05,Offence,Switzerland
+77641,Dan Ndoye,2000-10-25,Offence,Switzerland
+122313,Zeki Amdouni,2000-12-04,Offence,Switzerland
+24545,Hernán Galíndez,1987-03-30,Goalkeeper,Ecuador
+24881,Gonzalo Valle,1996-02-28,Goalkeeper,Ecuador
+169139,Moisés Ramírez,2000-09-09,Goalkeeper,Ecuador
+24673,Ángelo Preciado,1998-02-18,Defence,Ecuador
+24740,Félix Torres,1997-01-11,Defence,Ecuador
+32642,Pervis Estupiñán,1998-01-21,Defence,Ecuador
+114102,William Pacho,2001-10-16,Defence,Ecuador
+114331,Jackson Porozo,2000-08-04,Defence,Ecuador
+125674,Piero Hincapié,2002-01-09,Defence,Ecuador
+178928,Joel Ordoñez,2004-04-21,Defence,Ecuador
+192819,Yaimar Medina,2004-11-05,Defence,Ecuador
+24670,Alan Franco,1998-08-21,Midfield,Ecuador
+24988,Jordy Alcívar,1999-08-05,Midfield,Ecuador
+121103,Moisés Caicedo,2001-11-02,Midfield,Ecuador
+166131,Pedro Vite,2002-03-09,Midfield,Ecuador
+205684,Ray Paez,2007-05-04,Midfield,Ecuador
+212692,Denil Castillo,2004-03-24,Midfield,Ecuador
+24562,Jordy Caicedo,1997-11-18,Offence,Ecuador
+40009,Enner Valencia,1989-11-04,Offence,Ecuador
+56066,Gonzalo Plata,2000-11-01,Offence,Ecuador
+98549,John Yeboah,2000-06-23,Offence,Ecuador
+178940,Anthony Valencia,2003-07-21,Offence,Ecuador
+179174,Alan Minda,2003-05-14,Offence,Ecuador
+187375,Nilson Angulo,2003-06-19,Offence,Ecuador
+189975,Kevin Rodríguez,2000-03-04,Offence,Ecuador
+215510,Jeremy,2005-03-19,Offence,Ecuador
+3484,Kristoffer Nordfeldt,1989-06-23,Goalkeeper,Sweden
+149732,Viktor Johansson,1998-09-14,Goalkeeper,Sweden
+180671,Jacob Widell Zetterström,1998-07-11,Goalkeeper,Sweden
+3492,Victor Nilsson-Lindelöf,1994-07-17,Defence,Sweden
+3500,Ken Sema,1993-09-30,Defence,Sweden
+31019,Carl Starfelt,1995-06-01,Defence,Sweden
+31531,Gabriel Gudmundsson,1999-04-29,Defence,Sweden
+31560,Hjalmar Ekdal,1998-10-21,Defence,Sweden
+31926,Eric Smith,1997-01-08,Defence,Sweden
+145937,Daniel Svensson,2002-02-12,Defence,Sweden
+166538,Gustaf Lagerbielke,2000-04-10,Defence,Sweden
+167031,Isak Hien,1999-01-13,Defence,Sweden
+15354,Mattias Svanberg,1999-01-05,Midfield,Sweden
+31065,Jesper Karlström,1995-06-21,Midfield,Sweden
+72511,Benjamin Nygren,2001-07-08,Midfield,Sweden
+145613,Yasin Ayari,2003-10-06,Midfield,Sweden
+167409,Herman Johansson,1997-10-16,Midfield,Sweden
+180627,Besfort Zeneli,2002-11-21,Midfield,Sweden
+193622,Lucas Bergvall,2006-02-02,Midfield,Sweden
+6486,Alexander Isak,1999-09-21,Offence,Sweden
+8279,Viktor Gyökeres,1998-06-04,Offence,Sweden
+24083,Gustaf Nilsson,1997-05-23,Offence,Sweden
+111622,Alexander Bernhardsson,1998-09-08,Offence,Sweden
+166376,Anthony Elanga,2002-04-27,Offence,Sweden
+180673,Taha Ali,1998-07-01,Offence,Sweden
+192811,Elliot Stroud,2002-06-22,Offence,Sweden
+120246,Jindřich Staněk,1996-04-27,Goalkeeper,Czechia
+136350,Matej Kovar,2000-05-17,Goalkeeper,Czechia
+146753,Lukáš Horníček,2002-07-13,Goalkeeper,Czechia
+62536,Jaroslav Zelený,1992-08-20,Defence,Czechia
+62631,Vladimir Coufal,1992-08-22,Defence,Czechia
+62769,Tomáš Holeš,1993-03-31,Defence,Czechia
+127813,David Zima,2000-11-08,Defence,Czechia
+146716,David Jurásek,2000-08-07,Defence,Czechia
+188239,Robin Hranac,2000-01-29,Defence,Czechia
+254530,Štěpán Chaloupek,2003-03-08,Defence,Czechia
+1878,Ladislav Krejčí,1999-04-20,Midfield,Czechia
+6556,Vladimír Darida,1990-08-08,Midfield,Czechia
+15742,Tomáš Souček,1995-02-27,Midfield,Czechia
+62821,David Douděra,1998-05-31,Midfield,Czechia
+67970,Michal Sadílek,1999-05-31,Midfield,Czechia
+121312,Pavel Šulc,2000-12-29,Midfield,Czechia
+145322,Lukáš Červ,2001-04-10,Midfield,Czechia
+154082,Denis Višinský,2003-03-21,Midfield,Czechia
+269966,Alexandr Sojka,2003-04-02,Midfield,Czechia
+293648,Hugo Sochůrek,2008-06-07,Midfield,Czechia
+1826,Patrik Schick,1996-01-24,Offence,Czechia
+16396,Tomáš Chorý,1995-01-26,Offence,Czechia
+62726,Jan Kuchta,1997-01-08,Offence,Czechia
+99042,Adam Hložek,2002-07-25,Offence,Czechia
+99752,Mojmír Chytil,1999-04-29,Offence,Czechia
+120279,Lukáš Provod,1996-10-23,Offence,Czechia
+3548,Dominik Livaković,1995-01-09,Goalkeeper,Croatia
+16577,Ivor Pandur,2000-03-25,Goalkeeper,Croatia
+67883,Dominik Kotarski,2000-02-10,Goalkeeper,Croatia
+10206,Duje Ćaleta-Car,1996-09-17,Defence,Croatia
+15110,Marin Pongračić,1997-09-11,Defence,Croatia
+74268,Martin Erlic,1998-01-24,Defence,Croatia
+122188,Josip Stanišić,2000-04-02,Defence,Croatia
+122266,Joško Gvardiol,2002-01-23,Defence,Croatia
+134835,Josip Šutalo,2000-02-28,Defence,Croatia
+216835,Luka Vušković,2007-02-24,Defence,Croatia
+43,Luka Modrić,1985-09-09,Midfield,Croatia
+65,Mateo Kovačić,1994-05-06,Midfield,Croatia
+3553,Mario Pašalić,1995-02-09,Midfield,Croatia
+7843,Nikola Vlašić,1997-10-04,Midfield,Croatia
+23135,Nikola Moro,1998-03-12,Midfield,Croatia
+23222,Kristijan Jakić,1997-05-14,Midfield,Croatia
+82516,Luka Sučić,2002-09-08,Midfield,Croatia
+154013,Petar Sucic,2003-10-25,Midfield,Croatia
+156912,Martin Baturina,2003-02-16,Midfield,Croatia
+216138,Toni Fruk,2001-03-09,Midfield,Croatia
+318,Andrej Kramarić,1991-06-19,Offence,Croatia
+2004,Ivan Perišić,1989-02-02,Offence,Croatia
+2237,Ante Budimir,1991-07-22,Offence,Croatia
+56589,Petar Musa,1998-03-04,Offence,Croatia
+150052,Marco Pašalić,2000-09-14,Offence,Croatia
+156629,Igor Matanovic,2003-03-31,Offence,Croatia
+3561,Mohammed Al Owais,1991-10-10,Goalkeeper,Saudi Arabia
+233580,Nawaf Al Aqidi,2000-05-10,Goalkeeper,Saudi Arabia
+249787,Ahmed Al Kassar,1991-05-08,Goalkeeper,Saudi Arabia
+103094,Abdulelah Al Amri,1997-01-15,Defence,Saudi Arabia
+129098,Saud Abdulhamid,1999-07-18,Defence,Saudi Arabia
+132018,Ali Lajami,1996-04-24,Defence,Saudi Arabia
+244368,Hassan Al Tambakti,1999-02-09,Defence,Saudi Arabia
+244552,Hassan Kadesh,1992-09-27,Defence,Saudi Arabia
+253246,Moteb Al Harbi,2000-02-20,Defence,Saudi Arabia
+295325,Ali Majrashi,1999-10-01,Defence,Saudi Arabia
+295850,Jehad Thakri,2001-07-21,Defence,Saudi Arabia
+295852,Nawaf Boushal,1999-09-16,Defence,Saudi Arabia
+3574,Salem Al Dawsari,1991-08-19,Midfield,Saudi Arabia
+3583,Abdullah Al Khaibari,1996-08-16,Midfield,Saudi Arabia
+166119,Nasser Al Dawsari,1998-12-19,Midfield,Saudi Arabia
+189703,Ayman Yahya,2001-05-14,Midfield,Saudi Arabia
+248781,Musab Al Juwayr,2003-06-20,Midfield,Saudi Arabia
+248783,Mohammed Kanno,1994-09-22,Midfield,Saudi Arabia
+295324,Ziyad Al-Johani,2001-11-11,Midfield,Saudi Arabia
+295849,Mohammed Abu Al Shamat,2002-08-11,Midfield,Saudi Arabia
+295851,Alaa Al Hejji,1995-12-03,Midfield,Saudi Arabia
+114373,Sultan Mandash,1994-10-17,Offence,Saudi Arabia
+166114,Saleh Al Shehri,1993-11-01,Offence,Saudi Arabia
+189799,Abdullah Al-Hamdan,1999-09-12,Offence,Saudi Arabia
+244411,Khalid Al Ghannam,2000-11-07,Offence,Saudi Arabia
+249786,Firas Al Brikan,2000-05-14,Offence,Saudi Arabia
+99393,Aymen Dahmen,1997-01-28,Goalkeeper,Tunisia
+295200,Sabri Ben Hessen,1996-06-13,Goalkeeper,Tunisia
+295202,Abdelmouhib Chamakh,2001-08-25,Goalkeeper,Tunisia
+3595,Dylan Bronn,1995-06-19,Defence,Tunisia
+99394,Ali El Abdi,1993-12-20,Defence,Tunisia
+99799,Yan Valery,1999-02-22,Defence,Tunisia
+144669,Omar Rekik,2001-12-20,Defence,Tunisia
+173578,Yassine Chikhaoui,2004-06-09,Defence,Tunisia
+177695,Montassar Talbi,1998-05-26,Defence,Tunisia
+189007,Moutaz Neffati,2004-09-04,Defence,Tunisia
+273918,Mohamed Amine Ben Hamida,1995-12-15,Defence,Tunisia
+285769,Adem Arous,2004-07-17,Defence,Tunisia
+3608,Ellyes Skhiri,1995-05-10,Midfield,Tunisia
+6657,Rani Khedira,1994-01-27,Midfield,Tunisia
+141826,Anis Ben Slimane,2001-03-16,Midfield,Tunisia
+169325,Hannibal Mejbri,2003-01-21,Midfield,Tunisia
+172854,Hadj Mahmoud,2000-04-24,Midfield,Tunisia
+95125,Sebastian Tounekti,2002-07-13,Offence,Tunisia
+97476,Firas Chaouat,1996-05-08,Offence,Tunisia
+130471,Mortadha Ben Ouanes,1994-07-02,Offence,Tunisia
+161414,Ismaël Gharbi,2004-04-10,Offence,Tunisia
+171368,Elias Achouri,1999-02-10,Offence,Tunisia
+171927,Elias Saad,1999-12-27,Offence,Tunisia
+277192,Hazem Mastouri,1997-06-18,Offence,Tunisia
+279116,Rayan Elloumi,2007-09-17,Offence,Tunisia
+295662,Khalil Ayari,2005-02-02,Offence,Tunisia
+16641,Mert Günok,1989-03-01,Goalkeeper,Turkey
+29518,Altay Bayındır,1998-04-14,Goalkeeper,Turkey
+30283,Uğurcan Çakır,1996-04-05,Goalkeeper,Turkey
+9475,Çağlar Söyüncü,1996-05-23,Defence,Turkey
+9512,Kaan Ayhan,1994-11-10,Defence,Turkey
+9869,Ferdi Kadıoğlu,1999-10-07,Defence,Turkey
+10647,Mert Müldür,1999-04-03,Defence,Turkey
+29622,Zeki Çelik,1997-02-17,Defence,Turkey
+29804,Abdülkerim Bardakcı,1994-09-07,Defence,Turkey
+30548,Ozan Kabak,2000-03-25,Defence,Turkey
+37118,Merih Demiral,1998-03-05,Defence,Turkey
+127226,Samet Akaydın,1994-03-13,Defence,Turkey
+145831,Evren Eren Elmalı,2000-07-07,Defence,Turkey
+201,Salih Özcan,1998-01-11,Midfield,Turkey
+1754,Hakan Çalhanoğlu,1994-02-08,Midfield,Turkey
+7474,Orkun Kökçü,2000-12-29,Midfield,Turkey
+148295,İsmail Yüksek,1999-01-26,Midfield,Turkey
+169162,Arda Guler,2005-02-25,Midfield,Turkey
+180964,İrfan Kahveci,1995-07-15,Midfield,Turkey
+193605,Can Uzun,2005-11-11,Midfield,Turkey
+79906,Yunus Akgün,2000-07-07,Offence,Turkey
+149737,Muhammed Kerem Aktürkoğlu,1998-10-21,Offence,Turkey
+171972,Oguz Aydin,2000-10-27,Offence,Turkey
+172081,Baris Yilmaz,2000-05-23,Offence,Turkey
+188466,Deniz Gul,2004-07-02,Offence,Turkey
+191712,Kenan Yıldız,2005-05-04,Offence,Turkey
+805,Edouard Mendy,1992-03-01,Goalkeeper,Senegal
+8608,Yehvann Diouf,1999-11-16,Goalkeeper,Senegal
+20931,Mory Diaw,1993-06-22,Goalkeeper,Senegal
+194,Ismail Jakobs,1999-08-17,Defence,Senegal
+2086,Kalidou Koulibaly,1991-06-20,Defence,Senegal
+8723,Moussa Niakhaté,1996-03-08,Defence,Senegal
+38154,Abdoulaye Seck,1992-06-04,Defence,Senegal
+168667,Antoine Mendy,2004-05-27,Defence,Senegal
+190866,Mamadou Sarr,2005-08-29,Defence,Senegal
+205441,El Hadji Diouf,2004-12-28,Defence,Senegal
+633,Pape Gueye,1999-01-24,Midfield,Senegal
+3627,Idrissa Gana Guèye,1989-09-26,Midfield,Senegal
+8887,Krépin Diatta,1999-02-25,Midfield,Senegal
+37649,Pathé Ciss,1994-03-16,Midfield,Senegal
+170391,Pape Sarr,2002-09-14,Midfield,Senegal
+171876,Habib Diarra,2004-01-03,Midfield,Senegal
+204269,Lamine Camara,2004-01-01,Midfield,Senegal
+290450,Bara Ndiaye,2007-12-31,Midfield,Senegal
+3626,Sadio Mané,1992-04-10,Offence,Senegal
+3638,Ismaïla Sarr,1998-02-25,Offence,Senegal
+9148,Cherif Ndiaye,1996-01-23,Offence,Senegal
+94091,Iliman Ndiaye,2000-03-06,Offence,Senegal
+152515,Nicolas Jackson,2001-06-20,Offence,Senegal
+166640,Ahmadou Bamba Dieng,2000-03-23,Offence,Senegal
+218474,Assane Diao,2005-09-07,Offence,Senegal
+265040,Ibrahim M'Baye,2008-01-24,Offence,Senegal
+252052,Pape Thiaw,1981-02-05,Coach,Senegal
+3641,Thibaut Courtois,1992-05-11,Goalkeeper,Belgium
+129946,Senne Lammens,2002-07-07,Goalkeeper,Belgium
+191068,Mike Penders,2005-07-31,Goalkeeper,Belgium
+1836,Timothy Castagne,1995-12-05,Defence,Belgium
+3650,Thomas Meunier,1991-09-12,Defence,Belgium
+8873,Brandon Mechele,1993-01-28,Defence,Belgium
+142075,Maxim De Cuyper,2000-12-22,Defence,Belgium
+145893,Arthur Theate,2000-05-25,Defence,Belgium
+153556,Koni De Winter,2002-06-12,Defence,Belgium
+160926,Zeno Debast,2003-10-24,Defence,Belgium
+192677,Nathan Ngoy,2003-06-10,Defence,Belgium
+213534,Joaquin Seys,2005-03-28,Defence,Belgium
+3654,Kevin De Bruyne,1991-06-28,Midfield,Belgium
+3656,Axel Witsel,1989-01-12,Midfield,Belgium
+3658,Youri Tielemans,1997-05-07,Midfield,Belgium
+8858,Alexis Saelemaekers,1999-06-27,Midfield,Belgium
+8888,Hans Vanaken,1992-08-24,Midfield,Belgium
+8915,Nicolas Raskin,2001-02-23,Midfield,Belgium
+114024,Amadou Onana,2001-08-16,Midfield,Belgium
+129947,Charles De Ketelaere,2001-03-10,Midfield,Belgium
+182192,Diego Moreira,2004-08-06,Midfield,Belgium
+3662,Romelu Lukaku,1993-05-13,Offence,Belgium
+8128,Dodi Lukebakio,1997-09-24,Offence,Belgium
+8984,Leandro Trossard,1994-12-04,Offence,Belgium
+99775,Jeremy Doku,2002-05-27,Offence,Belgium
+213511,Matias Fernandez-Pardo,2005-02-03,Offence,Belgium
+3693,Munir Mohamedi,1989-05-10,Goalkeeper,Morocco
+3694,Yassine Bounou,1991-04-05,Goalkeeper,Morocco
+3695,Ahmed Reda Tagnaouti,1996-04-05,Goalkeeper,Morocco
+53,Achraf Hakimi,1998-11-04,Defence,Morocco
+7553,Noussair Mazraoui,1997-11-14,Defence,Morocco
+8296,Issa Diop,1997-01-09,Defence,Morocco
+81191,Nayef Aguerd,1996-03-30,Defence,Morocco
+137693,Anass Salah-Eddine,2002-01-18,Defence,Morocco
+150948,Chadi Riad,2003-06-17,Defence,Morocco
+172822,Redouane Halhal,2003-03-05,Defence,Morocco
+213459,Zakaria El Ouahdi,2001-12-31,Defence,Morocco
+277391,Youssef Belammari,1998-09-20,Defence,Morocco
+3705,Sofyan Amrabat,1996-08-21,Midfield,Morocco
+122511,Azzedine Ounahi,2000-04-19,Midfield,Morocco
+130173,Ismael Saibari,2001-01-28,Midfield,Morocco
+170647,Neil El Aynaoui,2001-07-02,Midfield,Morocco
+189873,Bilal El Khannouss,2005-05-09,Midfield,Morocco
+221819,Ayyoub Bouaddi,2007-10-02,Midfield,Morocco
+244929,Samir El Mourabet,2005-10-06,Midfield,Morocco
+7887,Brahim Diaz,1999-08-03,Offence,Morocco
+130502,Soufiane Rahimi,1996-06-02,Offence,Morocco
+172417,Ayoub El Kaabi,1993-06-25,Offence,Morocco
+175941,Abdessamad Ezzalzouli,2001-12-17,Offence,Morocco
+192313,Chemsdine Talbi,2005-05-09,Offence,Morocco
+245336,Gessime Yassine,2005-11-22,Offence,Morocco
+261438,Ayoube Amaimouni-Echghouyab,2004-11-30,Offence,Morocco
+10702,Alexander Schlager,1996-02-01,Goalkeeper,Austria
+10837,Patrick Pentz,1997-01-02,Goalkeeper,Austria
+217244,Florian Wiegele,2001-03-21,Goalkeeper,Austria
+349,David Alaba,1992-06-24,Defence,Austria
+395,Stefan Posch,1997-05-14,Defence,Austria
+6576,Philipp Mwene,1994-01-29,Defence,Austria
+6655,Kevin Danso,1998-09-19,Defence,Austria
+9447,Marco Friedl,1998-03-16,Defence,Austria
+9477,Philipp Lienhart,1996-07-11,Defence,Austria
+9549,Konrad Laimer,1997-05-27,Defence,Austria
+61968,Michael Svoboda,1998-10-15,Defence,Austria
+123212,David Affengruber,2001-03-19,Defence,Austria
+404,Florian Grillitsch,1995-08-07,Midfield,Austria
+6501,Alessandro Schöpf,1994-02-07,Midfield,Austria
+9551,Marcel Sabitzer,1994-03-17,Midfield,Austria
+16344,Xaver Schlager,1997-09-28,Midfield,Austria
+16346,Romano Schmid,2000-01-27,Midfield,Austria
+56829,Christoph Baumgartner,1999-08-01,Midfield,Austria
+113038,Nicolas  Seiwald,2001-05-04,Midfield,Austria
+113457,Alexander Prass,2001-05-26,Midfield,Austria
+167570,Carney Chukwuemeka,2003-10-20,Midfield,Austria
+176932,Paul Wanner,2005-12-23,Midfield,Austria
+6661,Michael Gregoritsch,1994-04-18,Offence,Austria
+8223,Marko Arnautovic,1989-04-19,Offence,Austria
+10761,Saša Kalajdžić,1997-07-07,Offence,Austria
+124324,Patrick Wimmer,2001-05-30,Offence,Austria
+3721,Camilo Vargas,1989-03-09,Goalkeeper,Colombia
+3722,David Ospina,1988-08-31,Goalkeeper,Colombia
+22742,Álvaro Montero,1995-03-29,Goalkeeper,Colombia
+3723,Santiago Arias,1992-01-13,Defence,Colombia
+3724,Johan Mojica,1992-08-21,Defence,Colombia
+3728,Yerry Mina,1994-09-23,Defence,Colombia
+3733,Davinson Sánchez,1996-06-12,Defence,Colombia
+8913,Deiver Machado,1993-09-02,Defence,Colombia
+22010,Daniel Muñoz,1996-05-26,Defence,Colombia
+22113,Jhon Lucumí,1998-06-26,Defence,Colombia
+82825,Willer Ditta,1997-01-23,Defence,Colombia
+365,James Rodríguez,1991-07-12,Midfield,Colombia
+3730,Juan Fernando Quintero,1993-01-18,Midfield,Colombia
+3737,Jefferson Lerma,1994-10-25,Midfield,Colombia
+29012,Jorge Carrascal,1998-05-25,Midfield,Colombia
+156738,Kevin Castaño,2000-09-29,Midfield,Colombia
+170657,Richard Rios,2000-06-02,Midfield,Colombia
+178353,Juan Portilla,1998-09-12,Midfield,Colombia
+191421,Gustavo Puerta,2003-07-23,Midfield,Colombia
+212,Jhon Córdoba,1993-05-11,Offence,Colombia
+22306,Jhon Arias,1997-09-21,Offence,Colombia
+22396,Luis Díaz,1997-01-13,Offence,Colombia
+32386,Luis Suárez,1997-12-02,Offence,Colombia
+32415,Cucho Hernández,1999-04-20,Offence,Colombia
+170245,Jaminton Campaz,2000-05-24,Offence,Colombia
+178432,Carlos Gómez,2002-09-12,Offence,Colombia
+3743,Mohamed El Shenawy,1988-12-18,Goalkeeper,Egypt
+132128,Mohamed Alaa,1999-09-01,Goalkeeper,Egypt
+251169,Oufa Shobeir,2000-03-17,Goalkeeper,Egypt
+295344,El Mahdi Soliman,1987-06-08,Goalkeeper,Egypt
+780,Karim Hafez,1996-03-12,Defence,Egypt
+83057,Mohamed Hany,1996-01-25,Defence,Egypt
+245519,Yasser Ibrahim,1993-02-10,Defence,Egypt
+245553,Ahmed El Fotouh,1998-03-22,Defence,Egypt
+245563,Mohamed Abdelmonem,1999-02-01,Defence,Egypt
+245625,Rami Rabia,1993-05-20,Defence,Egypt
+261033,Hossam Abdelmaguid,2001-04-30,Defence,Egypt
+295343,Tarek Alaa,2002-01-05,Defence,Egypt
+45207,Zizo,1996-01-10,Midfield,Egypt
+114669,Nabil Dunga,1996-04-06,Midfield,Egypt
+132389,Hamdy Fathy,1994-09-29,Midfield,Egypt
+180952,Trezeguet,1994-10-01,Midfield,Egypt
+191972,Emam Ashour,1998-02-20,Midfield,Egypt
+245550,Mohanad Lashin,1996-05-29,Midfield,Egypt
+245582,Marwan Attia,1998-08-12,Midfield,Egypt
+261012,Mahmoud Saber,2001-07-30,Midfield,Egypt
+295848,Mostafa Ziko,1997-04-27,Midfield,Egypt
+3754,Mohamed Salah,1992-06-15,Offence,Egypt
+66896,Omar Marmoush,1999-02-07,Offence,Egypt
+98222,Haissem Hassan,2002-02-08,Offence,Egypt
+253635,Ibrahim Adel,2001-04-24,Offence,Egypt
+274542,Hamza Abdelkarim,2008-01-01,Offence,Egypt
+21226,Maxime Crépeau,1994-05-11,Goalkeeper,Canada
+113351,Dayne St. Clair,1997-05-09,Goalkeeper,Canada
+189264,Owen Goodman,2003-11-27,Goalkeeper,Canada
+21288,Alphonso Davies,2000-11-02,Defence,Canada
+77691,Richie Laryea,1995-01-07,Defence,Canada
+81286,Alfie Jones,1997-10-07,Defence,Canada
+112209,Joel Waterman,1996-01-24,Defence,Canada
+113228,Derek Cornelius,1997-11-25,Defence,Canada
+118604,Alistair Johnston,1998-10-08,Defence,Canada
+192153,Moise Bombito,2000-03-30,Defence,Canada
+217596,Luc De Fougerolles,2005-10-12,Defence,Canada
+21199,Jonathan Osorio,1992-12-06,Midfield,Canada
+37479,Stephen Eustáquio,1996-12-21,Midfield,Canada
+72777,Mathieu Choinière,1999-02-07,Midfield,Canada
+171216,Nathan-Dylan Saliba,2004-02-07,Midfield,Canada
+172183,Ismael Kone,2002-06-06,Midfield,Canada
+181976,Ali Ahmed,2000-10-10,Midfield,Canada
+216809,Niko Sigur,2003-09-09,Midfield,Canada
+8924,Jonathan David,2000-01-14,Offence,Canada
+15958,Cyle Larin,1995-04-17,Offence,Canada
+110807,Liam Millar,1999-09-27,Offence,Canada
+111842,Jacob Shaffelburg,1999-11-26,Offence,Canada
+113175,Tajon Buchanan,1999-02-08,Offence,Canada
+140546,Marcelo Flores,2003-10-01,Offence,Canada
+177826,Tani Oluwaseyi,2000-05-15,Offence,Canada
+260992,Promise Akinpelu,2001-07-03,Offence,Canada
+154781,Alexandre Pierre,2001-02-25,Goalkeeper,Haiti
+170624,Johny Placide,1988-01-29,Goalkeeper,Haiti
+295199,Josué Duverger,2000-04-27,Goalkeeper,Haiti
+532,Carlens Arcus,1996-06-28,Defence,Haiti
+776,Jean-Kevin Duverne,1997-08-12,Defence,Haiti
+8845,Hannes Delcroix,1999-02-28,Defence,Haiti
+158228,Martin Expérience,1999-03-09,Defence,Haiti
+166220,Ricardo Adé,1990-05-21,Defence,Haiti
+253605,Duke LaCroix,1993-10-14,Defence,Haiti
+253661,Garven-Michee Metusala,1999-12-31,Defence,Haiti
+256398,Keeto Thermoncy,2006-03-29,Defence,Haiti
+291152,Wilguens Paugain,2001-08-24,Defence,Haiti
+788,Jean-Ricner Bellegarde,1998-06-27,Midfield,Haiti
+77609,Derrick Etienne,1996-11-25,Midfield,Haiti
+177049,Danley Jean Jacques,2000-05-20,Midfield,Haiti
+182788,Dominique Simon,2000-07-29,Midfield,Haiti
+250006,Carl Sainté,2002-08-09,Midfield,Haiti
+295197,Woodensky Pierre,2004-12-30,Midfield,Haiti
+5380,Duckens Nazon,1994-04-07,Offence,Haiti
+74870,Frantzdy Pierrot,1995-03-29,Offence,Haiti
+82421,Yassin Fortune,1999-01-30,Offence,Haiti
+83599,Wilson Isidor,2000-08-27,Offence,Haiti
+106726,Lenny Joseph,2000-10-12,Offence,Haiti
+125787,Louicius Don Deedson,2001-02-11,Offence,Haiti
+152737,Josué Casimir,2001-09-24,Offence,Haiti
+152801,Ruben Providence,2001-07-07,Offence,Haiti
+3797,Hossein Hosseini,1992-06-30,Goalkeeper,Iran
+103099,Payam Niazmand,1995-04-06,Goalkeeper,Iran
+171319,Alireza Beiranvand,1992-09-21,Goalkeeper,Iran
+3800,Ehsan Hajsafi,1990-02-25,Defence,Iran
+3804,Ramin Rezaeian,1990-03-21,Defence,Iran
+3811,Milad Mohammadi,1993-09-29,Defence,Iran
+231884,Hossein Kanaanizadegan,1994-03-23,Defence,Iran
+231889,Shojae Khalilzadeh,1989-05-14,Defence,Iran
+231900,Rouzbeh Cheshmi,1993-07-24,Defence,Iran
+249673,Saleh Hardani,1998-12-26,Defence,Iran
+295339,Ali Nemati,1996-02-07,Defence,Iran
+295340,Danial Eiri,2003-10-26,Defence,Iran
+3821,Saeid Ezatolahi,1996-10-01,Midfield,Iran
+189724,Mehdi Torabi,1994-09-10,Midfield,Iran
+189790,Mohammad Ghorbani,2001-05-21,Midfield,Iran
+244158,Ariya Yousefi,2002-04-22,Midfield,Iran
+249672,Medhi Ghayedi,1998-12-05,Midfield,Iran
+295334,Amir Razzaghinia,2006-04-11,Midfield,Iran
+3819,Alireza Jahanbakhsh,1993-08-11,Offence,Iran
+3820,Mehdi Taremi,1992-07-18,Offence,Iran
+33634,Dennis Eckert,1997-01-09,Offence,Iran
+119530,Ali Alipour,1995-11-11,Offence,Iran
+152180,Shahriar Moghanlou,1994-12-21,Offence,Iran
+172641,Mohammad Mohebi,1998-12-20,Offence,Iran
+179746,Saman Ghoddos,1993-09-06,Offence,Iran
+254746,Amir Hosseinzadeh,2000-10-30,Offence,Iran
+17645,Martin Zlomislić,1998-08-16,Goalkeeper,Bosnia-Herzegovina
+65105,Nikola Vasilj,1995-12-02,Goalkeeper,Bosnia-Herzegovina
+276572,Mladen Jurkas,2007-10-07,Goalkeeper,Bosnia-Herzegovina
+7786,Sead Kolašinac,1993-06-20,Defence,Bosnia-Herzegovina
+15357,Dennis Hadžikadunić,1998-07-09,Defence,Bosnia-Herzegovina
+17869,Nihad Mujakić,1998-04-15,Defence,Bosnia-Herzegovina
+23182,Nikola Katić,1996-10-10,Defence,Bosnia-Herzegovina
+65758,Stjepan Radeljić,1997-09-05,Defence,Bosnia-Herzegovina
+81816,Amar Dedić,2002-08-18,Defence,Bosnia-Herzegovina
+189153,Tarik Muharemović,2003-02-28,Defence,Bosnia-Herzegovina
+217097,Arjan Malic,2005-08-28,Defence,Bosnia-Herzegovina
+9400,Dženis Burnić,1998-05-22,Midfield,Bosnia-Herzegovina
+23206,Ivan Šunjić,1996-10-09,Midfield,Bosnia-Herzegovina
+30102,Amir Hadžiahmetović,1997-03-08,Midfield,Bosnia-Herzegovina
+119385,Armin Gigovic,2002-04-06,Midfield,Bosnia-Herzegovina
+147030,Ivan Bašić,2002-04-30,Midfield,Bosnia-Herzegovina
+189280,Benjamin Tahirovic,2003-03-03,Midfield,Bosnia-Herzegovina
+221764,Ermin Mahmic,2005-03-14,Midfield,Bosnia-Herzegovina
+275052,Amar Memić,2001-01-20,Midfield,Bosnia-Herzegovina
+1822,Edin Džeko,1986-03-17,Offence,Bosnia-Herzegovina
+17767,Jovo Lukić,1998-11-28,Offence,Bosnia-Herzegovina
+33242,Ermedin Demirovic,1998-03-25,Offence,Bosnia-Herzegovina
+63218,Haris Tabaković,1994-06-20,Offence,Bosnia-Herzegovina
+172226,Samed Bazdar,2004-01-31,Offence,Bosnia-Herzegovina
+186380,Esmir Bajraktarevic,2005-03-10,Offence,Bosnia-Herzegovina
+272213,Kerim Alajbegović,2007-09-21,Offence,Bosnia-Herzegovina
+28382,Luis Mejía,1991-03-16,Goalkeeper,Panama
+100186,Orlando Mosquera,1994-12-25,Goalkeeper,Panama
+110566,Cesar Samudio,1994-03-23,Goalkeeper,Panama
+22771,Roderick Miller,1992-04-03,Defence,Panama
+43786,Fidel Escobar,1995-01-09,Defence,Panama
+43787,Éric Davis,1991-03-31,Defence,Panama
+76711,Andrés Andrade,1998-10-16,Defence,Panama
+84481,César Blackman,1998-04-02,Defence,Panama
+100199,Jiovany Ramos,1997-01-26,Defence,Panama
+103208,José Cordoba,2001-06-03,Defence,Panama
+188908,Michael Murillo,1996-02-11,Defence,Panama
+253717,Edgardo Fariña,2001-09-21,Defence,Panama
+275040,Jorge Gutiérrez,1998-09-01,Defence,Panama
+3864,Adalberto Carrasquilla,1998-11-28,Midfield,Panama
+39139,Édgar Bárcenas,1993-10-23,Midfield,Panama
+43793,Aníbal Godoy,1990-02-10,Midfield,Panama
+58751,Alberto Quintero,1987-12-18,Midfield,Panama
+103158,Carlos Harvey,2000-02-03,Midfield,Panama
+166946,Christian Martinez,1997-02-06,Midfield,Panama
+3868,José Fajardo,1993-08-18,Offence,Panama
+8919,José Luis Rodríguez,1998-06-19,Offence,Panama
+28668,Cecilio Waterman,1991-04-13,Offence,Panama
+43795,Ismael Díaz,1997-05-12,Offence,Panama
+105650,Tomas Rodriguez,1999-03-09,Offence,Panama
+110577,César Yanis,1996-01-28,Offence,Panama
+159094,Azarias Londoño,2001-06-21,Offence,Panama
+53172,Márcio Rosa,1997-02-23,Goalkeeper,Cape Verde Islands
+120725,Vózinha,1986-06-03,Goalkeeper,Cape Verde Islands
+150997,C.J. dos Santos,2000-08-24,Goalkeeper,Cape Verde Islands
+593,Steven Moreira,1994-08-13,Defence,Cape Verde Islands
+814,Logan Costa,2001-04-01,Defence,Cape Verde Islands
+36618,Roberto Lopes,1992-06-17,Defence,Cape Verde Islands
+45328,Diney Borges,1995-01-17,Defence,Cape Verde Islands
+63097,Stopira,1988-05-20,Defence,Cape Verde Islands
+209178,Sidny Lopes Cabral,2002-09-18,Defence,Cape Verde Islands
+213136,Wagner Pina,2002-11-03,Defence,Cape Verde Islands
+246869,Kelvin Pires,2000-06-05,Defence,Cape Verde Islands
+7759,Deroy Duarte,1999-07-04,Midfield,Cape Verde Islands
+30554,Garry Rodrigues,1990-11-27,Midfield,Cape Verde Islands
+40121,Kevin Pina,1997-01-27,Midfield,Cape Verde Islands
+67968,Laros Duarte,1997-02-28,Midfield,Cape Verde Islands
+103108,Yannick Semedo,1995-12-29,Midfield,Cape Verde Islands
+167455,Jamiro Monteiro,1993-11-23,Midfield,Cape Verde Islands
+212575,João Paulo,1998-05-26,Midfield,Cape Verde Islands
+9278,Willy Semedo,1994-04-27,Offence,Cape Verde Islands
+30502,Ryan Mendes,1990-01-08,Offence,Cape Verde Islands
+37116,Jovane Cabral,1998-06-14,Offence,Cape Verde Islands
+145346,Telmo Arcanjo,2001-06-21,Offence,Cape Verde Islands
+151942,Gilson Tavares,2001-12-29,Offence,Cape Verde Islands
+166784,Nuno Da Costa,1991-02-10,Offence,Cape Verde Islands
+175919,Dailon Rocha Livramento,2001-05-04,Offence,Cape Verde Islands
+213119,Hélio Varela,2002-05-03,Offence,Cape Verde Islands
+98898,Timothy Fayulu,1999-07-24,Goalkeeper,Congo DR
+106838,Lionel Mpasi,1994-08-01,Goalkeeper,Congo DR
+170838,Matthieu Epolo,2005-01-15,Goalkeeper,Congo DR
+3894,Axel Tuanzebe,1997-11-14,Defence,Congo DR
+7918,Chancel Mbemba,1994-08-08,Defence,Congo DR
+8158,Aaron Wan-Bissaka,1997-11-26,Defence,Congo DR
+8204,Arthur Masuaku,1993-11-07,Defence,Congo DR
+8700,Joris Kayembe,1994-08-08,Defence,Congo DR
+9160,Dylan Batubinsika,1996-02-15,Defence,Congo DR
+82600,Gédéon Kalulu,1997-08-29,Defence,Congo DR
+220602,Steve Kapuadi,1998-04-30,Defence,Congo DR
+8596,Gaël Kakuta,1991-06-21,Midfield,Congo DR
+8701,Samuel Moutoussamy,1996-08-12,Midfield,Congo DR
+8854,Edo Kayembe,1998-06-03,Midfield,Congo DR
+14596,Aaron Tshibola,1995-01-02,Midfield,Congo DR
+30876,Charles Pickel,1997-05-15,Midfield,Congo DR
+182273,Noah Sadiki,2004-12-17,Midfield,Congo DR
+192666,Ngal'ayel Mukau,2004-11-03,Midfield,Congo DR
+612,Yoane Wissa,1996-09-03,Offence,Congo DR
+9309,Theo Bongonda,1995-11-20,Offence,Congo DR
+21583,Cédric Bakambu,1991-04-11,Offence,Congo DR
+74554,Simon Banza,1996-08-13,Offence,Congo DR
+125668,Nathanael Mbuku,2002-03-16,Offence,Congo DR
+166776,Meschack Elia,1997-08-06,Offence,Congo DR
+243626,Brian Cipenga,1998-03-11,Offence,Congo DR
+245577,Fiston Mayele,1994-06-24,Offence,Congo DR
+616,Yahia Fofana,2000-08-21,Goalkeeper,Ivory Coast
+8292,Alban Lafont,1999-01-23,Goalkeeper,Ivory Coast
+170943,Mohamed Kone,2002-03-07,Goalkeeper,Ivory Coast
+526,Evan N'Dicka,1999-08-20,Defence,Ivory Coast
+700,Christopher Operi,1997-04-29,Defence,Ivory Coast
+37432,Ghislain Konan,1995-12-27,Defence,Ivory Coast
+113375,Wilfried Singo,2000-12-25,Defence,Ivory Coast
+135473,Guela Doué,2002-10-17,Defence,Ivory Coast
+149731,Emmanuel Agbadou,1997-06-17,Defence,Ivory Coast
+167098,Odilon Kossounou,2001-01-04,Defence,Ivory Coast
+191760,Ousmane Diomande,2003-12-04,Defence,Ivory Coast
+1747,Franck Kessié,1996-12-19,Midfield,Ivory Coast
+2126,Seko Fofana,1995-05-07,Midfield,Ivory Coast
+8307,Ibrahim Sangaré,1997-12-02,Midfield,Ivory Coast
+8430,Jean Michaël Seri,1991-07-19,Midfield,Ivory Coast
+269161,Christ Ravynel Inao Oulaï,2006-04-06,Midfield,Ivory Coast
+8412,Nicolas Pépé,1995-05-29,Offence,Ivory Coast
+128710,Evann Guessand,2001-07-01,Offence,Ivory Coast
+133584,Amad Diallo,2002-07-11,Offence,Ivory Coast
+144698,Parfait Guiagon,2001-02-22,Offence,Ivory Coast
+152738,Ange-Yoan Bonny,2003-10-25,Offence,Ivory Coast
+156808,Sepe Elye Wahi,2003-01-02,Offence,Ivory Coast
+166249,Simon Adingra,2002-01-01,Offence,Ivory Coast
+188275,Oumar Diakite,2003-12-20,Offence,Ivory Coast
+249312,Bazoumana Touré,2006-03-02,Offence,Ivory Coast
+277484,Yan Diomandé,2006-11-14,Offence,Ivory Coast
+103173,Salah Zakaria,1999-04-24,Goalkeeper,Qatar
+129104,Meshaal Barsham,1998-02-14,Goalkeeper,Qatar
+156781,Mahmoud Abunada,2000-02-05,Goalkeeper,Qatar
+115828,Boualem Khoukhi,1990-07-09,Defence,Qatar
+189707,Jassem Gaber Abdulsallam,2002-02-20,Defence,Qatar
+189725,Homam Ahmed,1999-08-25,Defence,Qatar
+189969,Ró-Ró,1990-08-06,Defence,Qatar
+194260,Lucas Mendes,1990-07-03,Defence,Qatar
+249804,Sultan Al Brake,1996-04-07,Defence,Qatar
+253305,Hashemi Al Hussain,2003-08-15,Defence,Qatar
+295191,Issa Laye,1997-12-22,Defence,Qatar
+295196,Ayoub Al-Oui,2005-03-11,Defence,Qatar
+57667,Assim Madibo,1996-10-22,Midfield,Qatar
+115827,Abdulaziz Hatem,1990-10-28,Midfield,Qatar
+115829,Karim Boudiaf,1990-09-16,Midfield,Qatar
+115832,Ahmed Fathy,1993-01-25,Midfield,Qatar
+129107,Yusuf Abdurisag,1999-08-06,Midfield,Qatar
+249923,Ahmed Al Ganehi,2000-09-22,Midfield,Qatar
+253301,Tahsin Jamshid,2006-06-16,Midfield,Qatar
+295195,Mohamed Al-Mannai,2003-10-30,Midfield,Qatar
+57652,Akram Afif,1996-11-18,Offence,Qatar
+115837,Almoez Ali,1996-08-19,Offence,Qatar
+135684,Mohammed Muntari,1993-12-20,Offence,Qatar
+189973,Hassan Al Haydos,1990-12-11,Offence,Qatar
+189976,Ahmed Alaa Eldin,1993-01-31,Offence,Qatar
+255986,Edmílson,1994-08-19,Offence,Qatar
+243818,Yazeed Abu Layla,1993-01-08,Goalkeeper,Jordan
+249669,Abdallah Al Fakhouri,2000-01-22,Goalkeeper,Jordan
+250010,Noureddin Bani Ateyah,1993-01-25,Goalkeeper,Jordan
+116915,Ehsan Haddad,1994-02-05,Defence,Jordan
+116921,Saleem Obaid,1992-01-17,Defence,Jordan
+119303,Yazan Al Arab,1996-01-31,Defence,Jordan
+202806,Mohammad Abualnadi,2001-02-08,Defence,Jordan
+244110,Abdallah Naseeb,1994-02-25,Defence,Jordan
+249653,Saed Al Rosan,1997-02-01,Defence,Jordan
+295354,Husam Abu Dahab,2000-05-13,Defence,Jordan
+295867,Anas Badawi,1997-09-13,Defence,Jordan
+231890,Nizar Al Rashdan,1999-03-23,Midfield,Jordan
+244171,Rajaei Ayed,1993-07-25,Midfield,Jordan
+244206,Noor Al Rawabdeh,1997-02-24,Midfield,Jordan
+244241,Mohammad Abu Hasheesh,1995-05-09,Midfield,Jordan
+249756,Ibrahim Saadeh,2000-04-27,Midfield,Jordan
+295351,Mohammad Al-Dawoud,1992-12-04,Midfield,Jordan
+295352,Amer Jamous,2002-07-03,Midfield,Jordan
+98763,Musa Al Taamari,1997-06-10,Offence,Jordan
+116928,Mahmoud Al Mardi,1993-10-06,Offence,Jordan
+244174,Ali Olwan,2000-03-26,Offence,Jordan
+244346,Mohannad Abu Taha,2003-02-02,Offence,Jordan
+249762,Mohammad Abu Zrayq,1997-12-30,Offence,Jordan
+280317,Ibrahim Sabra,2006-02-01,Offence,Jordan
+295348,Odeh Fakhoury,2005-11-20,Offence,Jordan
+295350,Ali Azaizeh,2004-04-13,Offence,Jordan
+117137,Jalal Hassan,1991-05-18,Goalkeeper,Iraq
+132162,Fahad Talib,1994-10-21,Goalkeeper,Iraq
+236206,Ahmed Basil,1996-08-19,Goalkeeper,Iraq
+129968,Hussein Ali,2002-03-01,Defence,Iraq
+152724,Merchas Doski,1999-12-07,Defence,Iraq
+210821,Rebin Sulaka,1992-04-12,Defence,Iraq
+236191,Mustafa Saadoun,2001-05-25,Defence,Iraq
+236195,Ahmed Yahya,1995-07-01,Defence,Iraq
+236201,Frans Putros,1993-07-14,Defence,Iraq
+249839,Zaid Tahseen,2001-01-29,Defence,Iraq
+249877,Manaf Younis,1996-11-16,Defence,Iraq
+253190,Akam Hashem,1998-08-16,Defence,Iraq
+31373,Amir Al Ammari,1997-07-27,Midfield,Iraq
+35515,Kevin Yakob,2000-10-10,Midfield,Iraq
+117481,Aimar Sher,2002-12-20,Midfield,Iraq
+123067,Ibrahim Bayesh,2000-05-01,Midfield,Iraq
+165049,Youssef Amyn,2003-08-21,Midfield,Iraq
+167462,Ahmed Qasem,2003-07-12,Midfield,Iraq
+176642,Zidane Iqbal,2003-04-27,Midfield,Iraq
+295321,Zaid Ismail,2002-01-03,Midfield,Iraq
+117153,Aymen Hussein,1996-03-22,Offence,Iraq
+177008,Ali Al-Hamadi,2002-03-01,Offence,Iraq
+193630,Marko Farji,2004-03-16,Offence,Iraq
+218847,Ali Jassim El-Aibi,2004-01-20,Offence,Iraq
+221753,Mohanad Ali,2000-06-20,Offence,Iraq
+295189,Ali Yousif,1996-01-19,Offence,Iraq
+243911,Abduvakhid Nematov,2001-03-20,Goalkeeper,Uzbekistan
+244395,Botir Ergashev,1995-06-23,Goalkeeper,Uzbekistan
+244531,Utkir Yusupov,1991-01-04,Goalkeeper,Uzbekistan
+132172,Rustam Ashurmatov,1996-07-07,Defence,Uzbekistan
+132173,Umar Eshmurodov,1992-11-30,Defence,Uzbekistan
+212868,Abdukodir Khusanov,2004-02-29,Defence,Uzbekistan
+221787,Jakhongir O'rozov,2004-01-18,Defence,Uzbekistan
+231904,Farrukh Sayfiyev,1991-01-17,Defence,Uzbekistan
+243825,Khodjiakbar Alijonov,1997-04-19,Defence,Uzbekistan
+243838,Sherzod Nasrullayev,1998-07-23,Defence,Uzbekistan
+243928,Abdulla Abdullayev,1997-09-01,Defence,Uzbekistan
+295345,Bekhruz Karimov,2007-08-07,Defence,Uzbekistan
+295866,Avazbek Ulmasaliev,2000-03-27,Defence,Uzbekistan
+49149,Dostonbek Xamdamov,1996-07-24,Midfield,Uzbekistan
+117321,Otabek Shukurov,1996-06-22,Midfield,Uzbekistan
+119221,Oston Urunov,2000-12-19,Midfield,Uzbekistan
+132176,Jamshid Iskanderov,1993-10-16,Midfield,Uzbekistan
+149716,Akmal Mozgovoy,2000-04-02,Midfield,Uzbekistan
+232740,Azizjon Ganiev,1998-02-22,Midfield,Uzbekistan
+232753,Odiljon Hamrobekov,1996-02-13,Midfield,Uzbekistan
+262464,Sherzod Esanov,2003-02-01,Midfield,Uzbekistan
+49307,Eldor Shomurodov,1995-06-29,Offence,Uzbekistan
+183140,Igor Sergeev,1993-04-30,Offence,Uzbekistan
+212675,Ruslanbek Jiyanov,2001-06-05,Offence,Uzbekistan
+214531,Abbosbek Fayzullaev,2003-10-03,Offence,Uzbekistan
+249659,Azizbek Amonov,1997-10-30,Offence,Uzbekistan
+9923,Mark Flekken,1993-06-13,Goalkeeper,Netherlands
+126870,Bart Verbruggen,2002-08-18,Goalkeeper,Netherlands
+137691,Robin Roefs,2003-01-17,Goalkeeper,Netherlands
+7417,Denzel Dumfries,1996-04-18,Defence,Netherlands
+7869,Virgil van Dijk,1991-07-08,Defence,Netherlands
+8240,Nathan Aké,1995-02-18,Defence,Netherlands
+97505,Mats Wieffer,1999-11-16,Defence,Netherlands
+98566,Jan Paul van Hecke,2000-06-08,Defence,Netherlands
+98816,Jurrien Timber,2001-06-17,Defence,Netherlands
+131177,Mickey van de Ven,2001-04-19,Defence,Netherlands
+189477,Jorrel Hato,2006-03-07,Defence,Netherlands
+1848,Marten de Roon,1991-03-29,Midfield,Netherlands
+7559,Frenkie de Jong,1997-05-12,Midfield,Netherlands
+7561,Justin Kluivert,1999-05-05,Midfield,Netherlands
+7688,Guus Til,1997-12-22,Midfield,Netherlands
+7693,Teun Koopmeiners,1998-02-28,Midfield,Netherlands
+7696,Tijjani Reijnders,1998-07-29,Midfield,Netherlands
+81793,Ryan Gravenberch,2002-05-16,Midfield,Netherlands
+97536,Quinten Timber,2001-06-17,Midfield,Netherlands
+7457,Donyell Malen,1999-01-19,Offence,Netherlands
+7459,Cody Gakpo,1999-05-07,Offence,Netherlands
+7565,Noa Lang,1999-06-17,Offence,Netherlands
+7697,Wout Weghorst,1992-08-07,Offence,Netherlands
+8472,Memphis Depay,1994-02-13,Offence,Netherlands
+97535,Brian Brobbey,2002-02-01,Offence,Netherlands
+102193,Crysencio Summerville,2001-10-30,Offence,Netherlands
+6843,Ørjan Nyland,1990-09-10,Goalkeeper,Norway
+44441,Egil Selvik,1997-07-30,Goalkeeper,Norway
+146024,Sander Tangvik,2002-11-29,Goalkeeper,Norway
+16068,Kristoffer Ajer,1998-04-17,Defence,Norway
+16197,Torbjørn Heggem,1999-01-12,Defence,Norway
+37913,Fredrik Bjørkan,1998-08-21,Defence,Norway
+38548,Marcus Pedersen,2000-07-16,Defence,Norway
+44030,Julian Ryerson,1997-11-17,Defence,Norway
+44032,Leo Østigård,1999-11-28,Defence,Norway
+135036,Henrik Falchener,2003-05-08,Defence,Norway
+145159,Sondre Langås,2001-02-02,Defence,Norway
+205467,David Wolfe,2002-04-23,Defence,Norway
+7421,Morten Thorsby,1996-05-05,Midfield,Norway
+7427,Martin Ødegaard,1998-12-17,Midfield,Norway
+8973,Sander Berge,1998-02-14,Midfield,Norway
+37924,Patrick Berg,1997-11-24,Midfield,Norway
+38088,Fredrik Aursnes,1995-12-10,Midfield,Norway
+44033,Kristian Thorstvedt,1999-03-13,Midfield,Norway
+150589,Thelo Aasgaard,2002-05-02,Midfield,Norway
+8167,Alexander Sørloth,1995-12-05,Offence,Norway
+37916,Jens Hauge,1999-10-12,Offence,Norway
+38101,Erling Haaland,2000-07-21,Offence,Norway
+157796,Andreas Schjelderup,2004-06-01,Offence,Norway
+169295,Antonio Nusa,2005-04-17,Offence,Norway
+179716,Oscar Bobb,2003-07-12,Offence,Norway
+213269,Jørgen Strand Larsen,2000-02-06,Offence,Norway
+3981,Angus Gunn,1996-01-22,Goalkeeper,Scotland
+15607,Craig Gordon,1982-12-31,Goalkeeper,Scotland
+34960,Liam Kelly,1996-01-23,Goalkeeper,Scotland
+3986,Grant Hanley,1991-11-20,Defence,Scotland
+5769,Dominic Hyam,1995-12-20,Defence,Scotland
+7868,Andrew Robertson,1994-03-11,Defence,Scotland
+15615,Kieran Tierney,1997-06-05,Defence,Scotland
+16070,Jack Hendry,1995-05-07,Defence,Scotland
+34411,Anthony Ralston,1998-11-16,Defence,Scotland
+34429,John Souttar,1996-09-25,Defence,Scotland
+34486,Scott McKenna,1996-11-12,Defence,Scotland
+101111,Aaron Hickey,2002-01-01,Defence,Scotland
+138174,Nathan Patterson,2001-10-16,Defence,Scotland
+7905,Scott McTominay,1996-12-08,Midfield,Scotland
+34494,Kenny McLean,1992-01-08,Midfield,Scotland
+34495,Ryan Christie,1995-02-22,Midfield,Scotland
+34638,Lewis Ferguson,1999-08-24,Midfield,Scotland
+34646,John McGinn,1994-10-18,Midfield,Scotland
+290139,Tyler Fletcher,2007-03-19,Midfield,Scotland
+4119,Che Adams,1996-07-13,Offence,Scotland
+25606,George Hirst,1999-02-15,Offence,Scotland
+35101,Ross Stewart,1996-07-11,Offence,Scotland
+35126,Lyndon Dykes,1995-10-07,Offence,Scotland
+52043,Lawrence Shankland,1995-08-10,Offence,Scotland
+176789,Ben Doak,2005-11-11,Offence,Scotland
+270697,Findlay Curtis,,Offence,Scotland
+7412,Trevor Doornbusch,1999-07-06,Goalkeeper,Curaçao
+7437,Eloy Room,1989-02-06,Goalkeeper,Curaçao
+171283,Tyrick Bodak,2002-02-15,Goalkeeper,Curaçao
+7229,Roshon van Eijma,1998-06-09,Defence,Curaçao
+7438,Joshua Brenet,1994-03-20,Defence,Curaçao
+7443,Armando Obispo,1999-03-05,Defence,Curaçao
+7744,Sheral Floranus,1998-08-23,Defence,Curaçao
+9428,Riechedly Bazoer,1996-10-12,Defence,Curaçao
+55417,Juriën Gaari,1993-12-23,Defence,Curaçao
+137697,Shurandy Sambo,2001-08-19,Defence,Curaçao
+149120,Ar'jany Martha,2003-09-04,Defence,Curaçao
+177433,Deveron Fonville,2003-05-16,Defence,Curaçao
+4280,Leandro Bacuna,1991-08-21,Midfield,Curaçao
+7274,Godfried Roemeratoe,1999-08-19,Midfield,Curaçao
+7518,Juninho Bacuna,1997-08-07,Midfield,Curaçao
+53327,Kevin Felida,1999-11-11,Midfield,Curaçao
+98483,Tahith Chong,1999-12-04,Midfield,Curaçao
+166156,Livano Comenencia,2004-02-03,Midfield,Curaçao
+191954,Tyrese Noslin,2002-09-11,Midfield,Curaçao
+6597,Gervane Kastaneer,1996-06-09,Offence,Curaçao
+7986,Kenji Gorré,1994-09-29,Offence,Curaçao
+8288,Jürgen Locadia,1993-11-07,Offence,Curaçao
+137025,Sontje Hansen,2002-05-18,Offence,Curaçao
+149134,Jearl Margaritha,2000-04-10,Offence,Curaçao
+156631,Jeremy Antonisse,2002-03-29,Offence,Curaçao
+190770,Brandley Kuwas,1992-09-19,Offence,Curaçao
