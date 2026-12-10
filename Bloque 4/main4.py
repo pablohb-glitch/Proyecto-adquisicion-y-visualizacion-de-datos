@@ -6,17 +6,19 @@ import time
 import streamlit as st
 import plotly.express as px
 import os
-import time
 from pathlib import Path
-import streamlit as st
-import plotly.express as px
 
 def extraer(endpoint):
     # Para sacar los endpoints hay que buscarlos en https://www.football-data.org/documentation/quickstart
     url = "https://api.football-data.org/v4"
     headers = {"X-Auth-Token": "dcf4acb46d3a43858e861ee31c4b2ab8"}
     return requests.get(f"{url}{endpoint}", headers=headers).json()
-    
+
+st.title("Bloque 4 - Análisis jugadores, ligas y sedes")
+
+#### Ejercicio 3 ####
+st.header("Ejercicio 3 - Relación mes de nacimiento y éxito deportivo")
+
 res = extraer("/competitions/WC/teams") # Obtenemos la información de los equipos del mundial
 jugadores = []
 for equipo in res.get("teams"): # Para cada equipo obtenemos la información de sus jugadores
@@ -42,7 +44,7 @@ plt.title("Histograma fechas de nacimiento")
 plt.xlabel("Mes de nacimiento")
 plt.ylabel("Número de jugadores")
 st.write("")
-st.write("CONCLUSIONES:")
+st.subheader("CONCLUSIONES:")
 st.write("-----------------------------------------------------------------------------------------------------------------------------------------------")
 st.write("")
 st.write("Viendo la distribución de los nacimientos de los jugadores a lo largo del año se puede ver como la cantidad de jugadores en los primeros meses" \
@@ -50,6 +52,8 @@ st.write("Viendo la distribución de los nacimientos de los jugadores a lo largo
 " de nacimiento y el éxito deportivo.")
 st.pyplot(plt.gcf())
 
+#### Ejercicio 4 ####
+st.header("Ejercicio 4 - Análisis de la presncia de las grandes ligas en el mundial")
 ids_ligas = ["PD", "PL","BL1","SA", "FL1"] # Buscamos el id de cada liga solicitada
 dataframes_ligas = []
 for id in ids_ligas:
@@ -116,8 +120,8 @@ st.write("Analizando el porcentaje de jguadores de las 5 grandes ligas en cada m
 "de europa en el mundial.")
 st.pyplot(plt.gcf())
 
-
-
+#### Ejercicio 6 ####
+st.header("Ejercicio 6 - Ubicaciones de los estadios en el mapa")
 df_partidos = pd.read_excel(next(Path("..").rglob("partidosWC26.xlsx"))) # Busca y carga partidosWC26.xlsx desde cualquier carpeta
 
 if os.path.exists("estadios_coordenadas.xlsx"):
@@ -164,40 +168,43 @@ st.write("COORDENADAS EXTRAÍDAS DE LOS ESTADIOS:")
 st.write("-----------------------------------------------------------------------------------------------------------------------------------------------")
 st.write(df_estadios)
 
+#### Ejercicio 7 ####
+@st.fragment # Sacado de la IA, para aislar esta parte del código y así no recorrer todo el código para recrear la página
+             # cada vez que se cambia el filtro
+def mostrar_dashboard():
+    st.header("Ejercicio 7 - Dashbooard interactivo")
+    st.title("Mapa de Estadios del Mundial 2026")
 
+    df_partidos["goles_totales"] = df_partidos["marcador_local"] + df_partidos["marcador_visitante"]
 
+    rondas = ["Todas"] + list(df_partidos["ronda"].dropna().unique())
+    ronda_elegida = st.selectbox("Selecciona una ronda del Mundial:", rondas)
 
-st.title("Mapa de Estadios del Mundial 2026")
+    if ronda_elegida == "Todas":
+        df_filtrado = df_partidos
+    else:
+        df_filtrado = df_partidos[df_partidos["ronda"] == ronda_elegida]
 
-df_partidos["goles_totales"] = df_partidos["marcador_local"] + df_partidos["marcador_visitante"]
+    resumen_estadios = df_filtrado.groupby("estadio").agg(
+        partidos_jugados=("estadio", "count"),
+        goles_marcados=("goles_totales", "sum")
+    ).reset_index()
 
-rondas = ["Todas"] + list(df_partidos["ronda"].dropna().unique())
-ronda_elegida = st.selectbox("Selecciona una ronda del Mundial:", rondas)
+    df_mapa = pd.merge(resumen_estadios, df_estadios, on="estadio", how="inner")
+    df_mapa = df_mapa.dropna(subset=["latitud", "longitud"])
 
-if ronda_elegida == "Todas":
-    df_filtrado = df_partidos
-else:
-    df_filtrado = df_partidos[df_partidos["ronda"] == ronda_elegida]
+    fig = px.scatter_geo(
+        df_mapa,
+        lat="latitud",
+        lon="longitud",
+        size="partidos_jugados",
+        color="goles_marcados",
+        hover_name="estadio",
+        hover_data={"ciudad": True, "partidos_jugados": True, "goles_marcados": True, "latitud": False, "longitud": False},
+        scope="north america",
+        title=f"Partidos jugados y goles marcados por estadio ({ronda_elegida})",
+        size_max=30
+    )
 
-resumen_estadios = df_filtrado.groupby("estadio").agg(
-    partidos_jugados=("estadio", "count"),
-    goles_marcados=("goles_totales", "sum")
-).reset_index()
-
-df_mapa = pd.merge(resumen_estadios, df_estadios, on="estadio", how="inner")
-df_mapa = df_mapa.dropna(subset=["latitud", "longitud"])
-
-fig = px.scatter_geo(
-    df_mapa,
-    lat="latitud",
-    lon="longitud",
-    size="partidos_jugados",
-    color="goles_marcados",
-    hover_name="estadio",
-    hover_data={"ciudad": True, "partidos_jugados": True, "goles_marcados": True, "latitud": False, "longitud": False},
-    scope="north america",
-    title=f"Partidos jugados y goles marcados por estadio ({ronda_elegida})",
-    size_max=30
-)
-
-st.plotly_chart(fig)
+    st.plotly_chart(fig)
+mostrar_dashboard()
